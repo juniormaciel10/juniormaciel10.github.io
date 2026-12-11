@@ -1,5 +1,5 @@
 {
-  "commit": "69325a2fe275f856883a3fdf1d6f6d63d156080b",
+  "commit": "f3fe9a8ad3db2666b3b15fb332f172367376cf54",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -17,97 +17,17 @@
       "sha256": "9a25b7067bdb6adf110e81fc8c8e6f86f1df88f339b417799e33a21bc304759c",
       "bytes": 664
     },
-    "assets/css/portfolio.css": {
-      "sha256": "15b00f55be3b428ccd9b0e749bbfa5d6698d0b6077c9f33499b55ecf12242e1a",
-      "bytes": 12343
+    "assets/css/v7.css": {
+      "sha256": "ca713070333c28f40e97c4b813f0baa821f4087bf3b59c96556c92e0129cf728",
+      "bytes": 23350
     },
-    "assets/css/home.css": {
-      "sha256": "28bf04bbde017a05d6e9e8067e50468b33eeac3926997df941dcd6461b21020a",
-      "bytes": 7422
+    "assets/js/v7.js": {
+      "sha256": "07ff38e503c94dbb4dcf06d540b6974bb8ec145e824a5847bccb71dd91f71f83",
+      "bytes": 10674
     },
-    "assets/css/home-opening.css": {
-      "sha256": "962d0f0bedf1df9dcc1fb752165a128c62482ff592e213b068aaa54c012b3d05",
-      "bytes": 2745
-    },
-    "assets/css/saturn.css": {
-      "sha256": "18aa148e33705a527c8b2703634e709ec5ee174d7bbc3871afac1b48335bb781",
-      "bytes": 3224
-    },
-    "assets/css/page-transitions.css": {
-      "sha256": "d5d09cfffd5154dd44cc8aedcef80f6e0e86a7dbff401ab27a78aaf1646db6b0",
-      "bytes": 1707
-    },
-    "assets/css/platform.css": {
-      "sha256": "dd983ce7aa9e4186d15a9c330941fb5d9be7f4fc89084bbb3ab1f27608413b2e",
-      "bytes": 30816
-    },
-    "assets/css/plataformas.css": {
-      "sha256": "e5b4e1d3a7b248b0d9b039eccc35fd5517f6419b289a46a5424bd793a2a3a103",
-      "bytes": 15455
-    },
-    "assets/css/cristal.css": {
-      "sha256": "bc5ef016bfe48da93e23503531b26c9796a784f51e7108d5703827ec77f72879",
-      "bytes": 20168
-    },
-    "assets/css/capitulos.css": {
-      "sha256": "5755a68faba80b7d127850eb6bedafcda19e909c265ff30ccadc8d2dc097fb7c",
-      "bytes": 21521
-    },
-    "assets/css/site.css": {
-      "sha256": "dd33dbe8ee582bfbbd5a9dac9804398b2cfa553358b65e3569b87731076284fc",
-      "bytes": 32133
-    },
-    "assets/css/projects.css": {
-      "sha256": "dfed7074c271b6d30ccc136ef91f4c1bb83bc8bf0f3994ceede9d0742ff4ed8c",
-      "bytes": 8758
-    },
-    "assets/css/surfaces.css": {
-      "sha256": "118bb7e3d8bf8ffc3ef88fa83e919b9efbc8150550616ade473412889f343915",
-      "bytes": 5057
-    },
-    "assets/js/portfolio-ui.js": {
-      "sha256": "3577c0bafa03a567f267b17a1f01fa3c8153a763f48490117570626c111f6081",
-      "bytes": 15387
-    },
-    "assets/js/home-opening.js": {
-      "sha256": "4d737702e351006fabdc6059fbe63c52a0adb388c1c0894eaf37e94bb3b88040",
-      "bytes": 9168
-    },
-    "assets/js/saturn-loader.js": {
-      "sha256": "72d3626dcc5d4c527b4dde235e572bb08ac6a378b180791e2be9326e8c39fd5c",
-      "bytes": 1462
-    },
-    "assets/js/card-previews.js": {
-      "sha256": "816227cc54d79d7ace60d51ed438d5e42c81e4c4cdb643efc4a7fb61caeea7a9",
-      "bytes": 2144
-    },
-    "assets/js/lp-animation.js": {
-      "sha256": "6286f43aff01aef043a13a9b9aece81e282cf95472d2c8272b4fd6b23d94d550",
-      "bytes": 1174
-    },
-    "assets/js/capitulos.js": {
-      "sha256": "9f209072ee246ba2cb80db674018b0a0c881a0bddd03b7afbf54c230863da9e8",
-      "bytes": 31736
-    },
-    "assets/js/projetos-lista.js": {
-      "sha256": "35264af983004d59353b3b22bd0b9b38d1572499758c11fd8dbcc5d16438f96a",
-      "bytes": 1086
-    },
-    "assets/js/site.js": {
-      "sha256": "d81e81a53e97178b21382da67507e24eeb2c7b45ee55f9e6a2e33b21012ade1c",
-      "bytes": 11573
-    },
-    "assets/js/page-transitions.js": {
-      "sha256": "ca7e36cebe263823a9a9b89767f6dc6af51e0b1a2a0ba97ba43a4ff1c416a7ee",
-      "bytes": 7121
-    },
-    "assets/img/saturn/Three-LICENSE.txt": {
-      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
-      "bytes": 1081
-    },
-    "assets/img/saturn/CREDITOS.txt": {
-      "sha256": "e676221f725437f30c0778fd5621d1a00e733a8f1740c9ae69161204768c0d16",
-      "bytes": 439
+    "assets/js/linha.js": {
+      "sha256": "14b047ce52bf75f17f559ce4bf4110a42011e1a39473805895ca3d22c6e573aa",
+      "bytes": 11749
     },
     "assets/fonts/OFL-Figtree.txt": {
       "sha256": "bb272dfcd8801eb31fb98fe51828f76f0e41ac82f89256101df8021aa3d30ce2",
@@ -390,60 +310,8 @@
       "bytes": 40282
     },
     "assets/img/favicon.svg": {
-      "sha256": "7a1abf74ac4f3202d7f3b18cba59a48e5635d8e19308a142d94dd83647258544",
-      "bytes": 250
-    },
-    "assets/img/saturn/poster.webp": {
-      "sha256": "ba0a8e783381776019627a568eff9e72b8eb9f85842a9d0e6c7a9e02f1a87e32",
-      "bytes": 65332
-    },
-    "assets/img/portfolio/previews/plataforma-960.webp": {
-      "sha256": "54ac80b79b85a014f433d6dfbd04b4397bc7115969a77938da4f16e1434fa5fb",
-      "bytes": 36132
-    },
-    "assets/img/portfolio/previews/projetos-960.webp": {
-      "sha256": "863e77e358b1f6daed9ad48353bcd29316203484a7c7b3dc188b4eb74c9afc7d",
-      "bytes": 35008
-    },
-    "assets/img/saturn/surface.webp": {
-      "sha256": "46cb8ce7f825e703fb6a4b03a11fc1d427c7ab466fc6d3a6d0574858e65a73fc",
-      "bytes": 137808
-    },
-    "assets/img/saturn/surface-compact.webp": {
-      "sha256": "cda93a1a808e730092ec0c82978e47980d69da7117207407d8ba76fddb34546c",
-      "bytes": 38442
-    },
-    "assets/img/saturn/rings.png": {
-      "sha256": "1eb635e9fcb409ceea298050dcc6250375c191b77b640d62b2118fa5008efbef",
-      "bytes": 7094
-    },
-    "assets/img/portfolio/previews/plataforma-640.webp": {
-      "sha256": "60ea99b5a41110318261eeb8030e08bf7f60280ee95a41540dc4e87dd1b73ae0",
-      "bytes": 20650
-    },
-    "assets/img/portfolio/previews/projetos-640.webp": {
-      "sha256": "2bab7e4bb683322685dc442d46116effe1ffc3edecc1c5320a73a188c15bc71b",
-      "bytes": 18366
-    },
-    "assets/img/portfolio/plataformas/metas-1-visao-geral.webp": {
-      "sha256": "d131391e64480e39fcd33d722212ec77816e6466374fced3f1e5f4a163215a03",
-      "bytes": 60546
-    },
-    "assets/img/portfolio/plataformas/metas-2-destaques-do-dia.webp": {
-      "sha256": "9dc64a20a1511840b39478e1ddc5b0fd9b73e5b76bee06b7b7486fb54a56650e",
-      "bytes": 49890
-    },
-    "assets/img/portfolio/plataformas/metas-3-metas-do-mes.webp": {
-      "sha256": "a80a4573c74a3bac82a2867c49fc045ee9c9169115d93d64cff494c318c539a3",
-      "bytes": 27498
-    },
-    "assets/img/portfolio/plataformas/metas-4-vendas-por-dia.webp": {
-      "sha256": "5c57c5b3f597baf028e326a0e7c4e993dc2378c6900908291180f821e783567e",
-      "bytes": 18126
-    },
-    "assets/img/portfolio/plataformas/metas-5-tabela-diaria.webp": {
-      "sha256": "a105d7c6356530d924f37bb776aea574bfb0dd97ee281e7eef0a3a415e7c0150",
-      "bytes": 25164
+      "sha256": "44ce215e195a4937a3aa7e65c741f2ed148aa4782d7b52dc56d689b79e5f87cf",
+      "bytes": 251
     },
     "assets/img/portfolio/plataformas/painel-de-vendas-e-metas-poster.webp": {
       "sha256": "17847d8f15efce9cde9b494ec915e3f69530f501c49191a6ba0b7ad94dd99dbd",
@@ -457,66 +325,6 @@
       "sha256": "f474ca5c4bbcff457b028988a14dfde53499988bc8ea906019a57ae3c1a00d37",
       "bytes": 721402
     },
-    "assets/img/portfolio/plataformas/metas-no-celular.webp": {
-      "sha256": "0ac8ca5bf8b5507cb689664ed5a0a3bd405319e5bc23710056702103567e94fd",
-      "bytes": 89030
-    },
-    "assets/img/portfolio/plataformas/central-1-cadastro.webp": {
-      "sha256": "886323ae28f226fb2aa71b11a0fdcbbd48d339d3c8b5a83b7c8ddcaaed7415e2",
-      "bytes": 99300
-    },
-    "assets/img/portfolio/plataformas/central-2-materiais-da-prf.webp": {
-      "sha256": "d38f1caf9ff366a29502ca80bc62146cc4f901ee8484e5943dda7a30d292a0a4",
-      "bytes": 125242
-    },
-    "assets/img/portfolio/plataformas/central-3-da-busca-ao-estudo.webp": {
-      "sha256": "3c9cf5b0693b35736e888b52f108453344c1aec632353ffbf89ea7dd08d15174",
-      "bytes": 56894
-    },
-    "assets/img/portfolio/plataformas/central-4-blog.webp": {
-      "sha256": "95e803ed88601010ccab9af24e0cd98307d22722868cdfa0714be0f9909c73d6",
-      "bytes": 41890
-    },
-    "assets/img/portfolio/plataformas/central-5-duvidas.webp": {
-      "sha256": "44057e30b31c6350cee46126e5014a9c378db67f32c2ace0ceb92bb8ea8522c0",
-      "bytes": 39456
-    },
-    "assets/img/portfolio/plataformas/central-de-materiais-gratuitos-poster.webp": {
-      "sha256": "5c38e2864e346dfacb8946501c8d04d8f8dfa741941ba0c274f691497b367142",
-      "bytes": 162180
-    },
-    "assets/video/plataformas/central-de-materiais-gratuitos.mp4": {
-      "sha256": "faa5a6ea4bf58b5469ec8b56bdd502dc2b5aa71238b86b9d31e02ba7391528fe",
-      "bytes": 3400393
-    },
-    "assets/video/plataformas/central-de-materiais-gratuitos.webm": {
-      "sha256": "626ca09ef30a3c9090b125841d219de140e38858c252a13b8e91846fe2ba72e4",
-      "bytes": 3693271
-    },
-    "assets/img/portfolio/plataformas/central-no-celular.webp": {
-      "sha256": "37a3060beae9c54f66f8e925178db43bb306a5f49cf2fbd3df83d1178e9581a8",
-      "bytes": 100822
-    },
-    "assets/img/portfolio/plataformas/inside-1-visao-geral.webp": {
-      "sha256": "8e0090ed25b38484a9e663e2c57e6757b6b414ef7e474c44b571da05ee768ea2",
-      "bytes": 86256
-    },
-    "assets/img/portfolio/plataformas/inside-2-campanhas.webp": {
-      "sha256": "60eecdaa375de6aed5974399304e7d0fbfae768aa66091391f401e3c0a1a49ff",
-      "bytes": 85750
-    },
-    "assets/img/portfolio/plataformas/inside-3-atendimento.webp": {
-      "sha256": "4e40dfdec740299b79a2ddc3b158a9c5b0304fed37c869e90b904726bb7c50e7",
-      "bytes": 74628
-    },
-    "assets/img/portfolio/plataformas/inside-4-analises.webp": {
-      "sha256": "43843a350b82686cc2fa9f052f9b6ab3960dd724cc64360531fdc040c6e28ea9",
-      "bytes": 72798
-    },
-    "assets/img/portfolio/plataformas/inside-5-dados-e-fontes.webp": {
-      "sha256": "be92d10bd422962991f75f8effc9b8d3f6e97df01551c24c84c13fa6f262a542",
-      "bytes": 121050
-    },
     "assets/img/portfolio/plataformas/painel-inside-sales-poster.webp": {
       "sha256": "69f076af09de25084426376bb0631cce8b718afb0ebf533dbc79a881155105b5",
       "bytes": 114456
@@ -529,33 +337,17 @@
       "sha256": "b16d4ff100b249f6f53d3d93f843ebc27f10e06302ac714ac15f6d72562a6a1c",
       "bytes": 2495167
     },
-    "assets/img/portfolio/plataformas/inside-no-celular.webp": {
-      "sha256": "223e3c5cf555be3de2de3383fea5f81ca379d81405207639d759a68a9f403c5e",
-      "bytes": 90208
+    "assets/img/portfolio/projetos-novos/origem-dos-leads-1-1600.webp": {
+      "sha256": "dbaaa1132b72b315819c03c0e7099c106128af48a0949727231ebe66117cf945",
+      "bytes": 69642
     },
-    "assets/img/portfolio/plataforma-inicio-1120.webp": {
-      "sha256": "bb0ff9a451b5e983d85900373bd34012084cd57d1cc593be4f399cd23dbda525",
-      "bytes": 55502
+    "assets/img/portfolio/projetos-novos/central-de-campanhas-1-1600.webp": {
+      "sha256": "d9aa0f831248d7bd4b0100adaf2f3e637c25c21e3936b9b96ff87e2572a70d3f",
+      "bytes": 94284
     },
-    "assets/img/portfolio/plataforma-aulas-preview.webp": {
-      "sha256": "86a09104290f21c0f7fcd9e51e844279d9d43996ab1af0efe2d315a05178648b",
-      "bytes": 66376
-    },
-    "assets/img/portfolio/plataforma-questoes-preview.webp": {
-      "sha256": "ac0add47637868744b048b67628614bf04b800baa68ef26a2c56a604bd8e9c19",
-      "bytes": 72302
-    },
-    "assets/img/portfolio/plataforma-ranking-preview.webp": {
-      "sha256": "8a500463bdd03f337443e6f47b9870a859d2be888255ebb233dd95a89268a1b3",
-      "bytes": 61756
-    },
-    "assets/img/portfolio/plataforma-lp.webp": {
-      "sha256": "7fcacd0e5ffa609525d50d45d3dab9165adcd50471572e0103f9fd3eaff147f8",
-      "bytes": 559250
-    },
-    "assets/img/portfolio/plataforma-lp-preview.webp": {
-      "sha256": "7257541daed608852834a00751ecfb86626798a5ad637b13d797bde4c147ad62",
-      "bytes": 58264
+    "assets/img/portfolio/projetos-novos/portal-engine-1-1600.webp": {
+      "sha256": "d7bc528b5aa8e240dedc166d3c5fa1ad4425999caef910913a8a495f273d51ad",
+      "bytes": 121050
     },
     "assets/img/portfolio/plataforma-lp-animacao-poster.webp": {
       "sha256": "72700b728521031c8c7545c9f8e26ce348f650ed9c8ad0efeb56ec4ad0da2891",
@@ -565,209 +357,105 @@
       "sha256": "f745a6049a1872edcfeb505c7d9d3ef2fef3881e50976d5d174484ee7cc95733",
       "bytes": 248881
     },
-    "assets/img/portfolio/plataformas/metas-1-visao-geral-celular.webp": {
-      "sha256": "55e7df07f13771e74215e7ad57cf904f052808a72134d144fb6c8af4cffd5555",
-      "bytes": 28932
+    "assets/img/portfolio/projetos-novos/simulador-sisu-1-1600.webp": {
+      "sha256": "57bd0d495e8d157e47803b7f00182045d7152132cdc00f40c28ea8f1b1a486f2",
+      "bytes": 62904
     },
-    "assets/img/portfolio/plataformas/metas-2-destaques-do-dia-celular.webp": {
-      "sha256": "71c004fdf8a6b9d09bd6599663f7e9f66cbd237a3257951775da8f8ad2740844",
-      "bytes": 33232
+    "assets/img/portfolio/projetos-novos/landing-pages-3-1600.webp": {
+      "sha256": "c15ce943d7c32f139bfc3df2e0002140df3c5b3da7ad08ab00da3c9fd3a3b617",
+      "bytes": 116790
     },
-    "assets/img/portfolio/plataformas/metas-3-metas-do-mes-celular.webp": {
-      "sha256": "2095b53565752ae175840b0d670822295abfa35862e04f296697470fb4c3327d",
-      "bytes": 24450
+    "assets/img/portfolio/projetos-novos/agente-notas-fiscais-1-1600.webp": {
+      "sha256": "c4942d3d5ce54cd687edc7bf96d6a0ab1013255d6cf7145b7c0fbdd7e7de83aa",
+      "bytes": 112034
     },
-    "assets/img/portfolio/plataformas/metas-4-vendas-por-dia-celular.webp": {
-      "sha256": "00aee602087f78b5d562bbd09975b39627e82977b29b713feed2348ec5bf7acb",
-      "bytes": 8380
+    "assets/img/portfolio/projetos-novos/mesas-1-1600.webp": {
+      "sha256": "2237c9401480aafebd93b2dffceb2d4809995ddc38abefdd5008667aaa98c1a0",
+      "bytes": 111460
     },
-    "assets/img/portfolio/plataformas/metas-5-tabela-diaria-celular.webp": {
-      "sha256": "d4dbacfefc774e942b0cd70a21866a5ad3fb63e637dec06258b7bd9cbff32c51",
-      "bytes": 103090
+    "assets/img/portfolio/projetos-novos/marketing-ciclo-1-1600.webp": {
+      "sha256": "e2b699e5b198141b58ad5217449eab3f6ee5a6649428bea004a55a2d26acb28f",
+      "bytes": 169898
     },
-    "assets/img/portfolio/plataformas/central-1-cadastro-celular.webp": {
-      "sha256": "28af5cf6982494a6320399c0741d930f9df222052d598a40c459a23fcf51a12b",
-      "bytes": 65172
+    "assets/img/portfolio/projetos-novos/origem-dos-leads-1-960.webp": {
+      "sha256": "1db4c58a02ef95b0bf6194cc9c93605ae0dea94459fd1641a7711fc77c97b90b",
+      "bytes": 33102
     },
-    "assets/img/portfolio/plataformas/central-2-materiais-da-prf-celular.webp": {
-      "sha256": "e69e78817212b7147853d70ca4c76ad8ad7556bcca470b44a98757284e0503c7",
-      "bytes": 93274
+    "assets/img/portfolio/projetos-novos/central-de-campanhas-1-960.webp": {
+      "sha256": "bdb865d6618a023a2976b1337cdf1df23153e270dc5e024b1b221a51885a4422",
+      "bytes": 45526
     },
-    "assets/img/portfolio/plataformas/central-3-da-busca-ao-estudo-celular.webp": {
-      "sha256": "bcf12e07ce9e8aa70eb02332bcdce47355873a3600706faad9598b24eaaf2ee7",
-      "bytes": 60610
+    "assets/img/portfolio/projetos-novos/portal-engine-1-960.webp": {
+      "sha256": "3b57bc98d1acea9b48ff9008fcddfd6ad0501ce0a79146a611588df2f0d1573c",
+      "bytes": 57096
     },
-    "assets/img/portfolio/plataformas/central-4-blog-celular.webp": {
-      "sha256": "72e2a6ad8c79cf1ee5ce8c7049110fc58abc92af1586f8c667200ea1a306d1f8",
-      "bytes": 55710
+    "assets/img/portfolio/projetos-novos/simulador-sisu-1-960.webp": {
+      "sha256": "6b3f64bea82dc1b9240e5b49e7856a5e07651f59c34ad714dbe9545375aef89f",
+      "bytes": 33578
     },
-    "assets/img/portfolio/plataformas/central-5-duvidas-celular.webp": {
-      "sha256": "26c9dcb3a093f272923065241119cb0be352b9bb494e181b70ee8b9e472b963c",
-      "bytes": 49270
+    "assets/img/portfolio/projetos-novos/landing-pages-3-960.webp": {
+      "sha256": "848f9b24c7fd172a8e9922f6844a70dde2f14715077fc6e290ee41bd8785a51f",
+      "bytes": 58158
     },
-    "assets/img/portfolio/plataformas/inside-1-visao-geral-celular.webp": {
-      "sha256": "fa2dec563c9be7320441b23fbf4bcacea1c32d7e3c4c0e8018b72b94562de448",
-      "bytes": 66190
+    "assets/img/portfolio/projetos-novos/agente-notas-fiscais-1-960.webp": {
+      "sha256": "4b8645b4dbf433655a6eaee636e4af06b965d0134a5c31ee98dad0b2cb22f42f",
+      "bytes": 57798
     },
-    "assets/img/portfolio/plataformas/inside-2-campanhas-celular.webp": {
-      "sha256": "4340d8b20be72b15767e6ba3bfef25c9a52d6921a2d9188fc4a9d39d5a8f9d46",
-      "bytes": 61630
+    "assets/img/portfolio/projetos-novos/mesas-1-960.webp": {
+      "sha256": "3393be11b022fde64b50531ebd2574506e7841dc7e7c7c225fd3371a885b94ed",
+      "bytes": 53250
     },
-    "assets/img/portfolio/plataformas/inside-3-atendimento-celular.webp": {
-      "sha256": "b102ba91f04aed9aaa2a3be0e4cbee1f4763edad95fdc36ff6c336ad384e4cef",
-      "bytes": 63188
-    },
-    "assets/img/portfolio/plataformas/inside-4-analises-celular.webp": {
-      "sha256": "6752175c525e3dba004750414fa4f008f54fbc8850067199eb34209f99a49c66",
-      "bytes": 60124
-    },
-    "assets/img/portfolio/plataformas/inside-5-dados-e-fontes-celular.webp": {
-      "sha256": "59cd89adeaee4435b9cd81fea8ed4536715dbcb82a85bf00692aca642ffa928f",
-      "bytes": 73410
-    },
-    "assets/img/portfolio/plataforma-inicio-mobile-preview.webp": {
-      "sha256": "c1442e0f18d25b19c82d57d6cce3300e1134ffb4f4c510ac9aedc8904212fff3",
-      "bytes": 85294
-    },
-    "assets/img/portfolio/plataforma-inicio-720.webp": {
-      "sha256": "81bd2a84d2196a82fb4b70978be8d25821e993985c3403d5131a742e6da1a521",
-      "bytes": 28784
-    },
-    "assets/img/portfolio/plataforma-inicio-preview.webp": {
-      "sha256": "102d894dc6cfaae2c003e4676d26e1188123cbc036916c4742d99fd4a33491e5",
-      "bytes": 91338
-    },
-    "assets/img/portfolio/plataforma-aulas-mobile-preview.webp": {
-      "sha256": "f057206e522f9624c2ca82ff467a22f80337fa2c89b508c1fa3f6a206f810ad2",
-      "bytes": 71604
-    },
-    "assets/img/portfolio/plataforma-questoes-mobile-preview.webp": {
-      "sha256": "ad4c18784d0e31c19ace6277118c8220b739616152601ca3b1d7ea5f46e978bd",
-      "bytes": 71268
-    },
-    "assets/img/portfolio/plataforma-ranking-mobile-preview.webp": {
-      "sha256": "5f16a38018cd6e6629e0e4a0f8cda87e193b88ecefb6dc07084c8a681d7a969a",
-      "bytes": 70260
-    },
-    "assets/img/portfolio/plataforma-lp-mobile-preview.webp": {
-      "sha256": "b80446ef0edd3518e615bd7a5f43c9780a5c7790ef34a3e601a336a3e2c21708",
-      "bytes": 81400
-    },
-    "assets/img/portfolio/game-two-godot-patio-preview-640.webp": {
-      "sha256": "f2808ec344bd1ae89a9189d9d79a0b5740726cba39efbfdbda93c67bc5f0791d",
-      "bytes": 16192
-    },
-    "assets/img/portfolio/modelo-cabelo-wolfcut-recorte-640.webp": {
-      "sha256": "032db820dccdf46bf108ce5729348f06b9232a81653eac6b505bcc73f1d677ed",
-      "bytes": 21832
-    },
-    "assets/downloads/portfolio-modelagem-3d.pdf": {
-      "sha256": "50d673758ab741076f36d52f3bab6c6e81577cb6ef39b7918d6b5f20eadb3692",
-      "bytes": 1068253
-    },
-    "assets/img/portfolio/fortuna-blender-carro-preview-640.webp": {
-      "sha256": "ae485de32d0ac26ac46c4dbdc1b202ef3f72896b3deb3bd1414d4c19a9d5cc0c",
-      "bytes": 6280
-    },
-    "assets/img/estudo-tarefas.webp": {
-      "sha256": "7ac847127c84a17e0d8e8df0c9f6a6af48e1ef0a39ce6a83f3bebf61657182fa",
-      "bytes": 31766
-    },
-    "assets/img/planejamento-percurso.webp": {
-      "sha256": "5056dc58c4988fe3571e2177f2d71a13cb89dc104d424d08f5ab35e9a3dff7ea",
-      "bytes": 43414
-    },
-    "assets/video/planejamento-percurso.mp4": {
-      "sha256": "8eec8f0cec8f93a288a0333c7fe0ab459e4adfa9524c45fe66d01d3eee9456d2",
-      "bytes": 315445
-    },
-    "assets/video/planejamento-percurso.vtt": {
-      "sha256": "e7c687bc855c31e86c0f362d6ca5789cb179e8f3be69a5347691b816a3b162ba",
-      "bytes": 472
-    },
-    "assets/img/estudo-revisoes.webp": {
-      "sha256": "69f6333bf596d8b30f18b67f357acdadffa3cc945f5ba1b5b0ee580d49e23be7",
-      "bytes": 32028
-    },
-    "assets/fonts/figtree-latin.woff2": {
-      "sha256": "4ba7d3d096695818fe0686be4f1e82c6b05134e18a22260336130335027462dd",
-      "bytes": 20156
-    },
-    "assets/img/portfolio/reference-platform-mesh.svg": {
-      "sha256": "9f064782ec44bfb4f158f3a35743dc1e9c8d9d48559dd2f6c49b0b15e83071e6",
-      "bytes": 61084
-    },
-    "assets/img/portfolio/reference-platform-hero.svg": {
-      "sha256": "63958101ddd01ccf7e76e9d974bce3c20931184e48bdca190bebeca92b01acf2",
-      "bytes": 901
+    "assets/img/portfolio/projetos-novos/marketing-ciclo-1-960.webp": {
+      "sha256": "24481f54b1dfa282ddd3b264a1a945caaa2ad5518d61e66153dcc22420a1e0f1",
+      "bytes": 88462
     },
     "index.html": {
-      "sha256": "dd41d5b2ac203950140d8eba7de135902f6fd9eb461164881103daae0eead484",
-      "bytes": 21408
+      "sha256": "b9959909142f9c420719ea65b0ebca1a7828fc4a7632f0c4203a6101fdf32c26",
+      "bytes": 34206
+    },
+    "sobre/index.html": {
+      "sha256": "38d0a3fef58a15f9377cac5fee9d0f8fa54a1040cae3cc537d96f1510dce6b32",
+      "bytes": 4947
     },
     "estudos/index.html": {
-      "sha256": "63acc96f89e71b6872b58bdf1f9da95385db216331024f91b90137fff750aa06",
-      "bytes": 585
+      "sha256": "f037739ad6bc7a7d4a161f8a25f9de005cbb965e0647a3241442d67b9c444fa7",
+      "bytes": 555
     },
     "plataforma/index.html": {
-      "sha256": "36c19bcc305804207f9ea626f4a858e405e75944214eedcb5e8ac00aae9ee607",
-      "bytes": 112792
+      "sha256": "acd0187e7cff23a2675f839428a4392fb10b0f01928076bb0223d778c36ef443",
+      "bytes": 544
     },
     "jogos/index.html": {
-      "sha256": "856cdac798e538f8d844806744b0f7eb076819221f18b6c7257484a2d3316942",
-      "bytes": 569
+      "sha256": "fd05ce2d31f6e7e19ebaa87252dc5197e770aee749d6a1522fa6abbb55f8412d",
+      "bytes": 512
     },
     "projetos/index.html": {
-      "sha256": "c14a3a1c0512aa703677e5b9b9a70d835b1809202d86f2b999ca21ba828e6454",
-      "bytes": 28312
+      "sha256": "4d8ab410abbdf040cd6d80f2fbf6d45513bbde7d0de1fc1b4fc3a73f6c14ceaa",
+      "bytes": 533
     },
     "projetos/planejamento-de-estudos/index.html": {
-      "sha256": "d264bfa556f0fc65078532778113121b05121d8f783a703fc55da933510693ef",
-      "bytes": 19323
+      "sha256": "ec51280472c5d2b3ec38c38b604601fd88479ffc865e497cc42e0117bd8ea214",
+      "bytes": 569
     },
     "projetos/resumos-de-estudo/index.html": {
-      "sha256": "485628e5a6c841e21c9ad5d067a5095834122a2094a4d053aaa0bed041d9005d",
-      "bytes": 12466
+      "sha256": "9facdd188adf1c458ee7665fd9c753ad8fa2d6c7a1546494ec7f056f35350af2",
+      "bytes": 623
     },
-    "assets/js/scene.a02a1a48ce8e.js": {
-      "sha256": "a02a1a48ce8eca27d6288c7863307fd37069e5a798e3079169e7dccd53dfd932",
-      "bytes": 547420
+    "assets/css/site.b146ba4771ce.css": {
+      "sha256": "b146ba4771ce2f2c3b5598688ccd30b1f528565d6708c54e3ac3015347db16a3",
+      "bytes": 21632
     },
-    "assets/css/site.9138a46fbe47.css": {
-      "sha256": "9138a46fbe47dec6fd4180c5fa906885cc6402aa48142e66def48096e0c73d2e",
-      "bytes": 26170
-    },
-    "assets/js/site.3ee563745d46.js": {
-      "sha256": "3ee563745d468099174a95eba4f45c7f159b8e0dc431d58cbd0616c39a993049",
-      "bytes": 17685
-    },
-    "assets/css/site.f7df48264a4f.css": {
-      "sha256": "f7df48264a4f78d2d4987417bdee74cf9e35c8bb3da0b4a679c7822857fef5c6",
-      "bytes": 98615
-    },
-    "assets/js/site.f14eff6e2dfa.js": {
-      "sha256": "f14eff6e2dfa65177c4aea3ba0428459be7ddb00f2284c7c9eb06f5af0ff8c95",
-      "bytes": 28070
-    },
-    "assets/js/site.b8db4a2db6a4.js": {
-      "sha256": "b8db4a2db6a45976970ad1733b3006c0bcb58c2dac46e75a069aaaec2fc5458f",
-      "bytes": 27750
-    },
-    "assets/css/site.fb89892511a6.css": {
-      "sha256": "fb89892511a66fe70f081f1597e1e2d6c7842c109a8af0eefa2ba752171ca170",
-      "bytes": 44812
-    },
-    "assets/js/site.9c9dd929a84a.js": {
-      "sha256": "9c9dd929a84add13344b521f8cc60c52b24a1ffb8a90f9270c1b227c5d5dbebb",
-      "bytes": 7669
+    "assets/js/site.0f77621e9859.js": {
+      "sha256": "0f77621e9859d38f9120ffeb8f114e4f4a0c4821042fb7368a0e34a815089402",
+      "bytes": 13455
     },
     "assets/build.json": {
-      "sha256": "9aed8dda389f63c597771ec0e4a4078e3e084dfc24f0a0abc72c05a9077b0e13",
-      "bytes": 1425
+      "sha256": "59c8ec5e6132c56abab2210a53dab6202b71e2dce7cbfc40bdc5a0f1524c26bd",
+      "bytes": 1308
     },
     "sitemap.xml": {
-      "sha256": "05c32985985acb89346ff9c8cd1e063d79484a62c3f31c8aac5059ec30f6f0cb",
-      "bytes": 625
+      "sha256": "73095ac78e0efc58fe29fe397d493cd0b582905695edd85c15796c8099167a2e",
+      "bytes": 290
     },
     "robots.txt": {
       "sha256": "12fa3f163273ff8b7596c5e3c8d6a9f3777ef1c135c83e4a3502723146996e23",

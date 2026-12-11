@@ -1,17 +1,21 @@
 {
-  "commit": "69325a2fe275f856883a3fdf1d6f6d63d156080b",
-  "data": "2026-11-04T21:57:25-03:00",
+  "commit": "f3fe9a8ad3db2666b3b15fb332f172367376cf54",
+  "data": "2026-12-11T04:53:25-03:00",
   "dirty": false,
-  "css": "assets/css/site.9138a46fbe47.css",
-  "js": "assets/js/site.3ee563745d46.js",
+  "css": "assets/css/site.b146ba4771ce.css",
+  "js": "assets/js/site.0f77621e9859.js",
   "pages": {
     "index.html": {
-      "css": "assets/css/site.9138a46fbe47.css",
-      "js": "assets/js/site.3ee563745d46.js",
-      "modules": [
-        "assets/js/scene.a02a1a48ce8e.js"
-      ],
-      "earlyJsBytes": 4810
+      "css": "assets/css/site.b146ba4771ce.css",
+      "js": "assets/js/site.0f77621e9859.js",
+      "modules": [],
+      "earlyJsBytes": 0
+    },
+    "sobre/index.html": {
+      "css": "assets/css/site.b146ba4771ce.css",
+      "js": "assets/js/site.0f77621e9859.js",
+      "modules": [],
+      "earlyJsBytes": 0
     },
     "estudos/index.html": {
       "css": null,
@@ -20,10 +24,10 @@
       "earlyJsBytes": 0
     },
     "plataforma/index.html": {
-      "css": "assets/css/site.f7df48264a4f.css",
-      "js": "assets/js/site.f14eff6e2dfa.js",
+      "css": null,
+      "js": null,
       "modules": [],
-      "earlyJsBytes": 4810
+      "earlyJsBytes": 0
     },
     "jogos/index.html": {
       "css": null,
@@ -32,20 +36,20 @@
       "earlyJsBytes": 0
     },
     "projetos/index.html": {
-      "css": "assets/css/site.f7df48264a4f.css",
-      "js": "assets/js/site.b8db4a2db6a4.js",
+      "css": null,
+      "js": null,
       "modules": [],
-      "earlyJsBytes": 4810
+      "earlyJsBytes": 0
     },
     "projetos/planejamento-de-estudos/index.html": {
-      "css": "assets/css/site.fb89892511a6.css",
-      "js": "assets/js/site.9c9dd929a84a.js",
+      "css": null,
+      "js": null,
       "modules": [],
       "earlyJsBytes": 0
     },
     "projetos/resumos-de-estudo/index.html": {
-      "css": "assets/css/site.fb89892511a6.css",
-      "js": "assets/js/site.9c9dd929a84a.js",
+      "css": null,
+      "js": null,
       "modules": [],
       "earlyJsBytes": 0
     }
