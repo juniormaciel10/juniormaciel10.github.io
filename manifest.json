@@ -1,5 +1,5 @@
 {
-  "commit": "f3fe9a8ad3db2666b3b15fb332f172367376cf54",
+  "commit": "3cf4abb32fed197395a3a39a7a02de16c9ff81e5",
   "files": {
     ".nojekyll": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -18,8 +18,8 @@
       "bytes": 664
     },
     "assets/css/v7.css": {
-      "sha256": "ca713070333c28f40e97c4b813f0baa821f4087bf3b59c96556c92e0129cf728",
-      "bytes": 23350
+      "sha256": "d341aafdd29caff3ced54da90a4365fe16228b158a131615312ce91c8cd86f9e",
+      "bytes": 23609
     },
     "assets/js/v7.js": {
       "sha256": "07ff38e503c94dbb4dcf06d540b6974bb8ec145e824a5847bccb71dd91f71f83",
@@ -410,11 +410,11 @@
       "bytes": 88462
     },
     "index.html": {
-      "sha256": "b9959909142f9c420719ea65b0ebca1a7828fc4a7632f0c4203a6101fdf32c26",
+      "sha256": "2007b9e741c4b1958dcb0fbc08015cbba36ad95ddfb6c084f0e72c53d050c012",
       "bytes": 34206
     },
     "sobre/index.html": {
-      "sha256": "38d0a3fef58a15f9377cac5fee9d0f8fa54a1040cae3cc537d96f1510dce6b32",
+      "sha256": "d7cc201ea89ce4a40f5110a2607c06703b45140bf22277c4e4c6c0ce7df6a781",
       "bytes": 4947
     },
     "estudos/index.html": {
@@ -441,16 +441,16 @@
       "sha256": "9facdd188adf1c458ee7665fd9c753ad8fa2d6c7a1546494ec7f056f35350af2",
       "bytes": 623
     },
-    "assets/css/site.b146ba4771ce.css": {
-      "sha256": "b146ba4771ce2f2c3b5598688ccd30b1f528565d6708c54e3ac3015347db16a3",
-      "bytes": 21632
+    "assets/css/site.66d7696a208f.css": {
+      "sha256": "66d7696a208ff4e5f192ac49955314ecccb94f1115903bceafed26aa94607395",
+      "bytes": 21735
     },
     "assets/js/site.0f77621e9859.js": {
       "sha256": "0f77621e9859d38f9120ffeb8f114e4f4a0c4821042fb7368a0e34a815089402",
       "bytes": 13455
     },
     "assets/build.json": {
-      "sha256": "59c8ec5e6132c56abab2210a53dab6202b71e2dce7cbfc40bdc5a0f1524c26bd",
+      "sha256": "099a84d87fcb0578c080f1fbe83a37a744498a2892433e94b55415f6b31acaaf",
       "bytes": 1308
     },
     "sitemap.xml": {

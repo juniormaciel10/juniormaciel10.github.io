@@ -230,7 +230,10 @@ body{position:relative}
 .orbita-progresso span{position:absolute;inset:0;background:var(--ocre);transform-origin:0 50%;transform:scaleX(var(--p4-prog,0))}
 .numeros{border-top:1px solid var(--linha)}
 .grupo+.grupo::before,.seguir::before{content:"";display:block;width:var(--casca);margin-inline:auto;height:1px;background:var(--linha)}
-.rodape{background:var(--espaco-2);z-index:-1} /* a linha passa por cima do fundo do rodapé e termina no e-mail */
+/* a linha passa por cima do fundo do rodapé e termina no e-mail: o fundo fica num ::before abaixo da linha,
+   e o rodapé em si não desce de camada (com z-index negativo, o body cobria os links e nada era clicável) */
+.rodape{background:transparent;isolation:auto;z-index:auto}
+.rodape::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--espaco-2)}
 .linha-dados{position:absolute;left:0;top:0;z-index:0;pointer-events:none;overflow:visible}
 .p4,.rodape-dentro{position:relative;z-index:1}
 .linha-dados .traco{fill:none;stroke:var(--ocre);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}

@@ -1,18 +1,18 @@
 {
-  "commit": "f3fe9a8ad3db2666b3b15fb332f172367376cf54",
-  "data": "2026-12-11T04:53:25-03:00",
+  "commit": "3cf4abb32fed197395a3a39a7a02de16c9ff81e5",
+  "data": "2026-12-11T22:57:18-03:00",
   "dirty": false,
-  "css": "assets/css/site.b146ba4771ce.css",
+  "css": "assets/css/site.66d7696a208f.css",
   "js": "assets/js/site.0f77621e9859.js",
   "pages": {
     "index.html": {
-      "css": "assets/css/site.b146ba4771ce.css",
+      "css": "assets/css/site.66d7696a208f.css",
       "js": "assets/js/site.0f77621e9859.js",
       "modules": [],
       "earlyJsBytes": 0
     },
     "sobre/index.html": {
-      "css": "assets/css/site.b146ba4771ce.css",
+      "css": "assets/css/site.66d7696a208f.css",
       "js": "assets/js/site.0f77621e9859.js",
       "modules": [],
       "earlyJsBytes": 0
