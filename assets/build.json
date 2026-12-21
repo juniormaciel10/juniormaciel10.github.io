@@ -1,0 +1,57 @@
+{
+  "commit": "94a247af1b38fdf53deb1961f8c5cbf5ed4754f9",
+  "data": "2026-12-21T11:41:49-03:00",
+  "dirty": false,
+  "css": "assets/css/site.be16af150c38.css",
+  "js": "assets/js/site.955b49aa75bd.js",
+  "pages": {
+    "index.html": {
+      "css": "assets/css/site.be16af150c38.css",
+      "js": "assets/js/site.955b49aa75bd.js",
+      "modules": [],
+      "earlyJsBytes": 0
+    },
+    "sobre/index.html": {
+      "css": "assets/css/site.be16af150c38.css",
+      "js": "assets/js/site.955b49aa75bd.js",
+      "modules": [],
+      "earlyJsBytes": 0
+    },
+    "estudos/index.html": {
+      "css": null,
+      "js": null,
+      "modules": [],
+      "earlyJsBytes": 0
+    },
+    "plataforma/index.html": {
+      "css": null,
+      "js": null,
+      "modules": [],
+      "earlyJsBytes": 0
+    },
+    "jogos/index.html": {
+      "css": null,
+      "js": null,
+      "modules": [],
+      "earlyJsBytes": 0
+    },
+    "projetos/index.html": {
+      "css": null,
+      "js": null,
+      "modules": [],
+      "earlyJsBytes": 0
+    },
+    "projetos/planejamento-de-estudos/index.html": {
+      "css": null,
+      "js": null,
+      "modules": [],
+      "earlyJsBytes": 0
+    },
+    "projetos/resumos-de-estudo/index.html": {
+      "css": null,
+      "js": null,
+      "modules": [],
+      "earlyJsBytes": 0
+    }
+  }
+}

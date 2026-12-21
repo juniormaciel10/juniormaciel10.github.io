@@ -1,0 +1,1185 @@
+{
+  "commit": "94a247af1b38fdf53deb1961f8c5cbf5ed4754f9",
+  "files": {
+    ".nojekyll": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "assets/img/og.png": {
+      "sha256": "f3932efeca29653570af255408b44d3d7c37f10a09f293ee6b1de70edc8af1bc",
+      "bytes": 45037
+    },
+    "assets/fonts/ClashDisplay-FFL.txt": {
+      "sha256": "145e7fe2429a3336ba215c070ef722000e01348a3e1baaa127e871bb5012f554",
+      "bytes": 12734
+    },
+    "assets/fonts/ClashDisplay-SOURCE.txt": {
+      "sha256": "9a25b7067bdb6adf110e81fc8c8e6f86f1df88f339b417799e33a21bc304759c",
+      "bytes": 664
+    },
+    "assets/css/v7.css": {
+      "sha256": "4ee38e04d2b4b2df0b24812f1a1f623fbb6859f821e9b23a18d1e5e38feb71e7",
+      "bytes": 31281
+    },
+    "assets/js/v7.js": {
+      "sha256": "3e076a496b10f7dbd41b89b6c5500c39c36d8efb33806f40ff9daa283f3ca9dd",
+      "bytes": 16749
+    },
+    "assets/js/linha.js": {
+      "sha256": "14b047ce52bf75f17f559ce4bf4110a42011e1a39473805895ca3d22c6e573aa",
+      "bytes": 11749
+    },
+    "assets/fonts/OFL-Figtree.txt": {
+      "sha256": "bb272dfcd8801eb31fb98fe51828f76f0e41ac82f89256101df8021aa3d30ce2",
+      "bytes": 4387
+    },
+    "assets/css/site.13e02b2ea62f.css": {
+      "sha256": "13e02b2ea62fc3e12632cd3b5fa8639c1534cc3258f44dd04a89a88500854dba",
+      "bytes": 68277
+    },
+    "assets/css/site.190a2da95ab3.css": {
+      "sha256": "190a2da95ab30895dea585620722c4d15e0ff88cb1c7781fe57fe99be35e08ac",
+      "bytes": 38410
+    },
+    "assets/css/site.3d0041a19870.css": {
+      "sha256": "3d0041a19870f877500d1e4221716bb13d53daa6d019a1bc81b3c3aa6c89c6aa",
+      "bytes": 31542
+    },
+    "assets/css/site.47f3e57a5e0e.css": {
+      "sha256": "47f3e57a5e0ec13830a6e99be77168c55b6e2f83f09e791f4695df39acae295c",
+      "bytes": 47001
+    },
+    "assets/css/site.54edb4dc0323.css": {
+      "sha256": "54edb4dc03239ebef330c53ef454288b50691d608c459b050d42479b6f879cd6",
+      "bytes": 40885
+    },
+    "assets/css/site.59bfafdb9e02.css": {
+      "sha256": "59bfafdb9e02ca1addd7dec9212f670a47b97a89600d2b562e04d1c48f07df48",
+      "bytes": 47886
+    },
+    "assets/css/site.a69ac67412a8.css": {
+      "sha256": "a69ac67412a834a95baacc15c2eaa8d02893e56f277ee8911b2308d5f6e3b472",
+      "bytes": 68319
+    },
+    "assets/css/site.cf46b2629174.css": {
+      "sha256": "cf46b26291745684d273b67877afb8a3c0876041f7eeb2079ca548985c3b2cb8",
+      "bytes": 31669
+    },
+    "assets/css/site.fb0e9bcb3cec.css": {
+      "sha256": "fb0e9bcb3cecebb0a39e5ca52d557982e7feabe52488cb34140dbb2b929de116",
+      "bytes": 51769
+    },
+    "assets/downloads/resumo-inteligencia-artificial.docx": {
+      "sha256": "3fdfc0a0def3e8e62299fc1ac91ff628c23433e83b684a2d4f96c73c48a44699",
+      "bytes": 50985
+    },
+    "assets/downloads/resumo-inteligencia-artificial.pdf": {
+      "sha256": "0cb787ab5c935a464a85a11b66aeec8798e8cf464ab96be9186a0a4cc1eb3c3c",
+      "bytes": 308010
+    },
+    "assets/fonts/ClashDisplay-Bold.woff2": {
+      "sha256": "aee84bf2818acb62280d04e7e1cf5d9d704c6b65e0930385709b9805fe470331",
+      "bytes": 15428
+    },
+    "assets/fonts/ClashDisplay-Semibold.woff2": {
+      "sha256": "5271b81f6d403a5accdcee2d3791edd3f7d81b9f71efe121fc399f446dc5b591",
+      "bytes": 16576
+    },
+    "assets/fonts/Geist.woff2": {
+      "sha256": "19f9c92546aa300c312235e3125af1b81394d8db9a4bc4a425cd5b641d2d54e1",
+      "bytes": 29400
+    },
+    "assets/fonts/GeistMono.woff2": {
+      "sha256": "684ad5b531f81d43c1e8c7038262d5db7cdc1f68006e04d6c7769efa8d33c8cc",
+      "bytes": 23128
+    },
+    "assets/img/auditoria-inventario.png": {
+      "sha256": "4b19bddb35be5aa2059fd3467a900a18fd38faf4f1cec354ca7e99a672f9235f",
+      "bytes": 3848
+    },
+    "assets/img/estudo-galeria-disciplinas.png": {
+      "sha256": "cd00976a0baf442dfbb724a7f64e9ffe0ec66a7c66ca5ea3f1b88018a64aba4f",
+      "bytes": 59986
+    },
+    "assets/img/estudo-galeria-disponibilidade.png": {
+      "sha256": "61bd3503c279077332274d64c40c1a995264d1012480c34c177ad3c5d8a3f8ab",
+      "bytes": 54502
+    },
+    "assets/img/estudo-galeria-formatos.png": {
+      "sha256": "47063045088794772b56fcbe7c9cc685a407034bca7609d52a2ed0b50cdcf4d3",
+      "bytes": 59726
+    },
+    "assets/img/estudo-galeria-retomada.png": {
+      "sha256": "ca884ed833ad8b09217bbec69bd39dec8a9edf88ae820bd82b8f0d101b72f202",
+      "bytes": 57868
+    },
+    "assets/img/estudo-galeria-revisoes.png": {
+      "sha256": "44ab9a168a8ab932ad03ee023d6f437934d881383e56fa60f1cbae3909b36499",
+      "bytes": 77739
+    },
+    "assets/img/estudo-galeria-tarefas.png": {
+      "sha256": "256c42cad7b800acbc04a9a3be95068bde223c46987f68e410bf90b87f507025",
+      "bytes": 84781
+    },
+    "assets/img/estudo-thumb-disciplinas.webp": {
+      "sha256": "7bb0731248a95ef1bbbbe9919f6c509f2b2a51f8d92d8d9a78cdb87e3fa38266",
+      "bytes": 3716
+    },
+    "assets/img/estudo-thumb-disponibilidade.webp": {
+      "sha256": "4c7e86ec541f69426c6e7ded80f8e42b1397f776d45a84830a2a7306c8f6e510",
+      "bytes": 3242
+    },
+    "assets/img/estudo-thumb-formatos.webp": {
+      "sha256": "3af593bc80db5b4297e5865efc996229362f2fee7a5d729792d8a3d703fe3205",
+      "bytes": 3632
+    },
+    "assets/img/estudo-thumb-retomada.webp": {
+      "sha256": "9869acaa4706caaa55b03f4e9d32ae41d1d71c1fc289486d47228c06991b38a7",
+      "bytes": 3736
+    },
+    "assets/img/estudo-thumb-revisoes.webp": {
+      "sha256": "23f2ed6ae65f65bca6e7c5bde033f9b497f16205dd74c4ec5aa855b7b2945871",
+      "bytes": 3092
+    },
+    "assets/img/estudo-thumb-tarefas.webp": {
+      "sha256": "531903bee61269db77370933863e15532ce539ee0061473f0f2a3db4c814613e",
+      "bytes": 3764
+    },
+    "assets/img/portfolio/game-two-praca-640.webp": {
+      "sha256": "bb68591087b4df2cab0c985cd051ccbe3b567d9c0d82ed1054c77a0710a2f111",
+      "bytes": 139604
+    },
+    "assets/img/portfolio/modelo-jaqueta-metro-640.webp": {
+      "sha256": "5983ed6ffd537e9080895bd8b46e371229f1ad6ceed000894f3a542f93906e08",
+      "bytes": 96682
+    },
+    "assets/img/portfolio/modelo-botas-orbita-640.webp": {
+      "sha256": "da4ce8bfd3dea1d965c595baa7ab3328b8ca6b1d0066b0ee6a9fb43a60d8dcc9",
+      "bytes": 81280
+    },
+    "assets/img/portfolio/modelo-blusa-trama-640.webp": {
+      "sha256": "4d6b747cb4f31a0665ba76014f48c615dedb6860abc8b2d038ebe309c1fa29af",
+      "bytes": 105630
+    },
+    "assets/img/portfolio/modelo-kit-passarela-640.webp": {
+      "sha256": "623ce02fdebb5867619a3e1e82fb6c4afe8f6675067a19821badabae7c3a0133",
+      "bytes": 79144
+    },
+    "assets/img/resumo-ia-previa.webp": {
+      "sha256": "3e710550292e74df6bb0063b3f7850589f385062330331bda214d1e6a22341cd",
+      "bytes": 59718
+    },
+    "assets/js/site.1df6404ae2a7.js": {
+      "sha256": "1df6404ae2a7549d213c2a677daf84f6af90bb8ebeb3d71a375620a4c63cdb2b",
+      "bytes": 33431
+    },
+    "assets/js/site.335fa577a2f7.js": {
+      "sha256": "335fa577a2f71778e93ce187679a677cefcbf11725b77e44df3eeadc807058fe",
+      "bytes": 206501
+    },
+    "assets/js/site.5d0bbee2ddae.js": {
+      "sha256": "5d0bbee2ddaec28f6ca29cc1b7dd78e34121ad223bd7462775bec222b24bc5f6",
+      "bytes": 7367
+    },
+    "assets/js/site.6c8064a96984.js": {
+      "sha256": "6c8064a969842e2f0b2646251a807150da0ce0623b24a70bd65987a7450df52d",
+      "bytes": 35468
+    },
+    "assets/js/site.791a93a07030.js": {
+      "sha256": "791a93a0703015f89aae0613ccecd96a78154fea8981dbd53b76e671c6c856bc",
+      "bytes": 18406
+    },
+    "assets/js/site.9c400e10dd33.js": {
+      "sha256": "9c400e10dd33851517e674977a45d707afa9055e56288d85e2db06da9c72e0da",
+      "bytes": 17226
+    },
+    "assets/js/site.aaa39e960ec1.js": {
+      "sha256": "aaa39e960ec14ac6dcbc2d90042d8db69b070d92d7f1527811501a83e4063f8e",
+      "bytes": 17652
+    },
+    "assets/js/site.b073de5d6b1d.js": {
+      "sha256": "b073de5d6b1d7b5fb4adce724d506857f4f4a62d6ea61e6b132f513f73a8c294",
+      "bytes": 17430
+    },
+    "assets/js/site.b092c9602a26.js": {
+      "sha256": "b092c9602a26689f988d78d911172cfe184a1cf864958bd01cd1a78609bc154f",
+      "bytes": 7412
+    },
+    "assets/img/portfolio/plataforma-inicio.webp": {
+      "sha256": "7e2b9a38bfa66c201b2ab8c4ebfffef6ee68cb251ae89359417de3cf92b27de2",
+      "bytes": 685722
+    },
+    "assets/img/portfolio/plataforma-aulas.webp": {
+      "sha256": "e055a09cf936c4e7b5b051dbff199f061e5a29e98d0b9cb0730475ef25e16d0f",
+      "bytes": 530430
+    },
+    "assets/img/portfolio/plataforma-questoes.webp": {
+      "sha256": "e2a3e90a2355e33353f6f32de9edb5a92a5e7ceafa4beed7b0a402370c3b7f97",
+      "bytes": 574224
+    },
+    "assets/img/portfolio/plataforma-ranking.webp": {
+      "sha256": "2b21204405ae0e5c315185fcc07ec528242c96f24c97892cd0f8762991679811",
+      "bytes": 496678
+    },
+    "assets/img/portfolio/plataforma-inicio-mobile.webp": {
+      "sha256": "7f70d7c8d3b7feb970c1538ae3e8425f39be07d28e890e92cdc39319208ed2ac",
+      "bytes": 677052
+    },
+    "assets/img/portfolio/plataforma-aulas-mobile.webp": {
+      "sha256": "71fe59492fdebac31d05499742ac6a80299a2e22e1e192e9dffb930082c34d1f",
+      "bytes": 464530
+    },
+    "assets/img/portfolio/plataforma-questoes-mobile.webp": {
+      "sha256": "2316b8b921d5ebe2ef7d6f4a741ba748bc6a9d74463109552bd6d817a5c431b3",
+      "bytes": 416664
+    },
+    "assets/img/portfolio/plataforma-ranking-mobile.webp": {
+      "sha256": "4ac0e83e011c9d9b0211d6c56fccfb26e83833e6cdbf57606ffec7138e61edc2",
+      "bytes": 383840
+    },
+    "assets/img/portfolio/modelo-jaqueta-metro.webp": {
+      "sha256": "90374847b0ebb9c506a88f45d41a3df414acbca26a5dcef1fe0a40f157fc676a",
+      "bytes": 186504
+    },
+    "assets/img/portfolio/modelo-jaqueta-metro-recorte-640.webp": {
+      "sha256": "2acb09538c6cc90408ffedc4d2f8d5243f50cd76a9e96f74e6472fc0a9b0acfc",
+      "bytes": 33702
+    },
+    "assets/img/portfolio/modelo-botas-orbita.webp": {
+      "sha256": "36051aef30467a60224ba3858a132654c9dd0d8dde0169d3bf7aa35be7780695",
+      "bytes": 148194
+    },
+    "assets/img/portfolio/modelo-botas-orbita-recorte-640.webp": {
+      "sha256": "12ae2adf4f992acbefbb84712d2502971c26d1d842be32bc014c4136419b0a3e",
+      "bytes": 34812
+    },
+    "assets/img/portfolio/modelo-blusa-trama.webp": {
+      "sha256": "f15b0e938cc1aeec02e4d2cb8cbe25207a70c19d67e8bc150a602eb2807b2576",
+      "bytes": 192402
+    },
+    "assets/img/portfolio/modelo-blusa-trama-recorte-640.webp": {
+      "sha256": "0ae5848be95c48214f2c131d14fe534391c6fe91bf0c8854035745fe9cc71d65",
+      "bytes": 36276
+    },
+    "assets/img/portfolio/modelo-kit-passarela.webp": {
+      "sha256": "19ae5ceaf743288628059802d486885802f32f06e328fcbb10fccddaace79149",
+      "bytes": 136438
+    },
+    "assets/img/portfolio/modelo-kit-passarela-recorte-640.webp": {
+      "sha256": "1dc323de4899c165b6cef14b1e03c79ba2f89af793a58e41871999f950786297",
+      "bytes": 49910
+    },
+    "assets/img/portfolio/modelo-jaqueta-metro-miniatura.webp": {
+      "sha256": "aab569f73b2a7a069bc27732856729d794dc332815d37f42ab3f95a4f3d90678",
+      "bytes": 5450
+    },
+    "assets/img/portfolio/modelo-botas-orbita-miniatura.webp": {
+      "sha256": "acf4dbbb5a45a658671230b68ff4dcda88566bc3e5ef7579b5edb613bc0d344f",
+      "bytes": 4968
+    },
+    "assets/img/portfolio/modelo-blusa-trama-miniatura.webp": {
+      "sha256": "05474e2615b3ddee638ff7319ef12308f558ce8f469be7bef6a1122297bfba8b",
+      "bytes": 4720
+    },
+    "assets/img/portfolio/modelo-kit-passarela-miniatura.webp": {
+      "sha256": "1d6999f562c836c95282be07719eea9593d36a8393a5208ee894ebdc6a144be1",
+      "bytes": 5842
+    },
+    "assets/img/portfolio/modelo-jaqueta-metro-recorte.webp": {
+      "sha256": "8634299605c237ffa401364fb0a89e8a7eb6a3eaa883225f34c3640e2a9356b2",
+      "bytes": 34196
+    },
+    "assets/img/portfolio/modelo-botas-orbita-recorte.webp": {
+      "sha256": "d82f35411649057bcf45d91368079697a7cfde7bc26ceb969522a0462894dc4a",
+      "bytes": 37392
+    },
+    "assets/img/portfolio/modelo-blusa-trama-recorte.webp": {
+      "sha256": "25b3cec8d0fedd984b58a703631070d8c767c23cbf2bb81f081b5a14c24ea77d",
+      "bytes": 41018
+    },
+    "assets/img/portfolio/modelo-kit-passarela-recorte.webp": {
+      "sha256": "d43c5720e69149af7f2e5881516ecc503895e80e6858d5fbe43771a798e04852",
+      "bytes": 50142
+    },
+    "assets/img/portfolio/plataforma-lp-mobile.webp": {
+      "sha256": "d58477311fff21f02c55065b46c680fcb6a201f1e99089da40d498b4990f9711",
+      "bytes": 569592
+    },
+    "assets/img/portfolio/plataforma-capa.webp": {
+      "sha256": "b1bdbb55ba46eade921d4ee2d0691af79b2e22776808d3f950b27c80c0eb59e4",
+      "bytes": 40282
+    },
+    "assets/img/favicon.svg": {
+      "sha256": "44ce215e195a4937a3aa7e65c741f2ed148aa4782d7b52dc56d689b79e5f87cf",
+      "bytes": 251
+    },
+    "assets/img/portfolio/plataformas/painel-de-vendas-e-metas-poster.webp": {
+      "sha256": "17847d8f15efce9cde9b494ec915e3f69530f501c49191a6ba0b7ad94dd99dbd",
+      "bytes": 134344
+    },
+    "assets/video/plataformas/painel-de-vendas-e-metas.mp4": {
+      "sha256": "fb2e11018faecc362cd8696f72e7530e1d3730acda4e414a43a56c4417d3a8a2",
+      "bytes": 949855
+    },
+    "assets/video/plataformas/painel-de-vendas-e-metas.webm": {
+      "sha256": "f474ca5c4bbcff457b028988a14dfde53499988bc8ea906019a57ae3c1a00d37",
+      "bytes": 721402
+    },
+    "assets/img/portfolio/telas/painel-de-vendas-e-metas-t1-1600.webp": {
+      "sha256": "08e67b67d7b9f4eea102a513a3e8e9f51890d8bfa5cfb74d46de57bbc80dce0a",
+      "bytes": 98428
+    },
+    "assets/img/portfolio/telas/painel-de-vendas-e-metas-t3-1600.webp": {
+      "sha256": "01a1cf1bc9dae1b729691be1a5b58d68d90f06bc37b2b6429e192313b9846b12",
+      "bytes": 93048
+    },
+    "assets/img/portfolio/telas/painel-de-vendas-e-metas-t2-1600.webp": {
+      "sha256": "3c98dcdc12f973bf3b282ca7cf2262153c910421e4cc4cd5d61df01a7d427a67",
+      "bytes": 76618
+    },
+    "assets/img/portfolio/telas/painel-de-vendas-e-metas-t4-1600.webp": {
+      "sha256": "4d00b1908f913ffd3a9d94f877dd9d2b992105d5538fa20bd49e85b2d36b0ca2",
+      "bytes": 76156
+    },
+    "assets/img/portfolio/plataformas/painel-de-vendas-e-metas-poster-mini.webp": {
+      "sha256": "7de882ac2d825eaffaa6f9c2142ecab2bf53916c3de06c56ae2a12293659b30b",
+      "bytes": 2360
+    },
+    "assets/img/portfolio/telas/painel-de-vendas-e-metas-t1-mini.webp": {
+      "sha256": "c88326d7df142724d8883d53af81e7ec2673a36726bbfad47e5b733383da2a6d",
+      "bytes": 2188
+    },
+    "assets/img/portfolio/telas/painel-de-vendas-e-metas-t3-mini.webp": {
+      "sha256": "77763d3b5885b2aa5edc4a98cb435412fc147cfc7f34fe8458e03bb73262cd91",
+      "bytes": 1676
+    },
+    "assets/img/portfolio/telas/painel-de-vendas-e-metas-t2-mini.webp": {
+      "sha256": "34a5a2b24665bb5654650e9028ceade9805d4caf63a70d13b5d4ec49db2b6fdd",
+      "bytes": 2224
+    },
+    "assets/img/portfolio/telas/painel-de-vendas-e-metas-t4-mini.webp": {
+      "sha256": "fb39cd5a4cbf36126d0b280abb21d76cfdcb0fb85253a985c760dc70bd269e33",
+      "bytes": 2326
+    },
+    "assets/img/portfolio/telas/caminho-da-venda-t1-1600.webp": {
+      "sha256": "d7689402c3e193498b24c8552cdf868c5494bafa99497e3ee4652cb37db07ba4",
+      "bytes": 67484
+    },
+    "assets/img/portfolio/telas/caminho-da-venda-t3-1600.webp": {
+      "sha256": "db4e1577b15ffe381de913d8c0896ce651cbfaeda17e6adf282ea6423e8ce79a",
+      "bytes": 68500
+    },
+    "assets/img/portfolio/telas/caminho-da-venda-t2-1600.webp": {
+      "sha256": "213ebb9bf1cc9ea9fbb27f4bc9958544e66194813498443f49942380a4ee9fb6",
+      "bytes": 61266
+    },
+    "assets/img/portfolio/telas/caminho-da-venda-t4-1600.webp": {
+      "sha256": "61669882d9ddf7862071016cf18991b49997f5796be312cffdf8717f105dbc53",
+      "bytes": 100082
+    },
+    "assets/img/portfolio/telas/caminho-da-venda-t1-mini.webp": {
+      "sha256": "3cfcd4395dd0fc47d83d0eac5c973e2de110310c07b222805dfa475a6c4522d0",
+      "bytes": 1734
+    },
+    "assets/img/portfolio/telas/caminho-da-venda-t3-mini.webp": {
+      "sha256": "d5357389e18596ce0e0db2f0a527bcfe2a36863b497fd02d2e9979c9ba2e1b6e",
+      "bytes": 1082
+    },
+    "assets/img/portfolio/telas/caminho-da-venda-t2-mini.webp": {
+      "sha256": "8b350b3a66fd920e463f7eec237791921b4c11842094e616d4c117ec4e448a70",
+      "bytes": 1492
+    },
+    "assets/img/portfolio/telas/caminho-da-venda-t4-mini.webp": {
+      "sha256": "d418edf0fab7f525406321ff781a5e098e51fb9ef443eb2034a828e6c3fb4a2d",
+      "bytes": 1830
+    },
+    "assets/img/portfolio/telas/origem-dos-leads-t11-1600.webp": {
+      "sha256": "cfc8c3f087419e69239211e953a5f0d07e28f4f3a8474b7ce8d01e02bb4b8478",
+      "bytes": 66556
+    },
+    "assets/img/portfolio/telas/origem-dos-leads-t12-1600.webp": {
+      "sha256": "028c55fb8ed31fa35c121f44cac8c66f208e97b0a14d7aa816b7028110198777",
+      "bytes": 75834
+    },
+    "assets/img/portfolio/telas/origem-dos-leads-t13-1600.webp": {
+      "sha256": "23f09f9002cdf38c4715ca30d39d63a43d047382a0c4177f411d27b609ac8b7c",
+      "bytes": 133340
+    },
+    "assets/img/portfolio/telas/origem-dos-leads-t14-1600.webp": {
+      "sha256": "6627f33cd4a7212b27df79672a0fe461ad6daec2da15dae7c98f858f1c4635f3",
+      "bytes": 86760
+    },
+    "assets/img/portfolio/telas/origem-dos-leads-t11-mini.webp": {
+      "sha256": "d8cebda41cc5f2dafdfedfa7864a9438a3643f19fd5ee48b038a2955151a4a20",
+      "bytes": 1498
+    },
+    "assets/img/portfolio/telas/origem-dos-leads-t12-mini.webp": {
+      "sha256": "070c2e6571f2ece13817e75de788244d835dcde9c637fd7a6091a83cd1dbbb07",
+      "bytes": 924
+    },
+    "assets/img/portfolio/telas/origem-dos-leads-t13-mini.webp": {
+      "sha256": "6ee399805e1088d2fdb3920c9d490170e0f95ad58232c35162dc206a1d460f80",
+      "bytes": 908
+    },
+    "assets/img/portfolio/telas/origem-dos-leads-t14-mini.webp": {
+      "sha256": "cc4e67f279f8ca958bbc61e00c0a614943bcf35011d127e5a16a403537802361",
+      "bytes": 1700
+    },
+    "assets/img/portfolio/telas/central-de-campanhas-t11-1600.webp": {
+      "sha256": "a57b0fa1c16a4c2897868aa2a917ddba6b86b734807eef54f3c7847eec30c984",
+      "bytes": 121036
+    },
+    "assets/img/portfolio/telas/central-de-campanhas-t12-1600.webp": {
+      "sha256": "78a6f581cd90ae07cd3f72161b1c513d4e967fbc668b97d058c7d93b4d1ffeaa",
+      "bytes": 127752
+    },
+    "assets/img/portfolio/telas/central-de-campanhas-t13-1600.webp": {
+      "sha256": "3912c8b1ebd97e8e5c16865882cad71474bc76c76a10637b9b535d0f3e49e3be",
+      "bytes": 87020
+    },
+    "assets/img/portfolio/telas/central-de-campanhas-t14-1600.webp": {
+      "sha256": "b362c1f955ac065e20d36980cf4fd4bc025b936e53f96c1ea4ad4b960291ca75",
+      "bytes": 111024
+    },
+    "assets/img/portfolio/telas/central-de-campanhas-t11-mini.webp": {
+      "sha256": "f931575a6ed485a5848abce793e3ce46162d5ab9aec8854f7f863dbd2b2ed4a2",
+      "bytes": 1062
+    },
+    "assets/img/portfolio/telas/central-de-campanhas-t12-mini.webp": {
+      "sha256": "fb2c3ae12e0831daf671784e0454f3754c4f40de646b795ecd8d2eb6e7b5cd6f",
+      "bytes": 1106
+    },
+    "assets/img/portfolio/telas/central-de-campanhas-t13-mini.webp": {
+      "sha256": "5b267398af1a536fd1769e22de3417532f62495299f03c04c98beb020aa3076e",
+      "bytes": 582
+    },
+    "assets/img/portfolio/telas/central-de-campanhas-t14-mini.webp": {
+      "sha256": "364ebfd1fc33fe07ba9d7277a93cd8411758bda10c5672c177120f4d7f8816ec",
+      "bytes": 1860
+    },
+    "assets/img/portfolio/telas/auditoria-de-painel-e-acervo-t11-1600.webp": {
+      "sha256": "d7d796ec2deb3f1f6607bcb15c419eeb7e6bdcad5c05f19668c1a49a74bec78b",
+      "bytes": 199470
+    },
+    "assets/img/portfolio/telas/auditoria-de-painel-e-acervo-t12-1600.webp": {
+      "sha256": "b647824c61c49f63d29c66549d5111e596ccfd0019e52c362a7125aea4d7122a",
+      "bytes": 118706
+    },
+    "assets/img/portfolio/telas/auditoria-de-painel-e-acervo-t13-1600.webp": {
+      "sha256": "2ea8a303d1ab5702c2246aaf73fff3a9a83f19c6115b3fda4bcffd77b7347b45",
+      "bytes": 113804
+    },
+    "assets/img/portfolio/telas/auditoria-de-painel-e-acervo-t14-1600.webp": {
+      "sha256": "b4cc767e40a1c40c43fe67240e1b3fde229dd3e97295506dd78f9b09a73e8d16",
+      "bytes": 156416
+    },
+    "assets/img/portfolio/telas/auditoria-de-painel-e-acervo-t11-mini.webp": {
+      "sha256": "6f5e65e4cc63683ed50f46289e3f0b959648e42eedc31596d85d86b4e53960a2",
+      "bytes": 956
+    },
+    "assets/img/portfolio/telas/auditoria-de-painel-e-acervo-t12-mini.webp": {
+      "sha256": "bcf80f8fc46ddc2e8da5d94264d6028bf0ace4102c688dea00a64d7071ceb84b",
+      "bytes": 1290
+    },
+    "assets/img/portfolio/telas/auditoria-de-painel-e-acervo-t13-mini.webp": {
+      "sha256": "b704b8d0b6e1e42bba491689944072734ad4a6fe1fc81639a3e925e17d649a74",
+      "bytes": 1282
+    },
+    "assets/img/portfolio/telas/auditoria-de-painel-e-acervo-t14-mini.webp": {
+      "sha256": "27e30f3326aecc87fc06e3943c33fa7935d388be3a99eb1159dbfa40bde94db3",
+      "bytes": 1124
+    },
+    "assets/img/portfolio/projetos-novos/portal-engine-1-1600.webp": {
+      "sha256": "d7bc528b5aa8e240dedc166d3c5fa1ad4425999caef910913a8a495f273d51ad",
+      "bytes": 121050
+    },
+    "assets/img/portfolio/telas/portal-engine-t1-1600.webp": {
+      "sha256": "221558a1b760abd1ae4faf5d4455e26f3fff795d9904ba95266459abd0b143a6",
+      "bytes": 196546
+    },
+    "assets/img/portfolio/telas/portal-engine-t3-1600.webp": {
+      "sha256": "05d9a0e49ceee06dc899bbf66c5ba93f508cbe3f4b365e68ebdc65bdbc296bf3",
+      "bytes": 139854
+    },
+    "assets/img/portfolio/telas/portal-engine-t2-1600.webp": {
+      "sha256": "a3b5d0e954e08a75630017ee7c561e2cb561a1ed51b1d3ffba86d845b94f222b",
+      "bytes": 105706
+    },
+    "assets/img/portfolio/telas/portal-engine-t4-1600.webp": {
+      "sha256": "c4cca7d9de3d4c8ea277edf7a9ba8c5686a8f114c73935450a1583120c648256",
+      "bytes": 121136
+    },
+    "assets/img/portfolio/projetos-novos/portal-engine-1-mini.webp": {
+      "sha256": "bc817200ea093b69fa99e0f2853eb9e21b1dc913ee3a7f055da012eb27c11694",
+      "bytes": 2204
+    },
+    "assets/img/portfolio/telas/portal-engine-t1-mini.webp": {
+      "sha256": "e365a485793e284454d816b6c9c77c195708b3e198a0b927919f3d681a8e556c",
+      "bytes": 2522
+    },
+    "assets/img/portfolio/telas/portal-engine-t3-mini.webp": {
+      "sha256": "9dbc2fc8c38fd5a2e976551962a3470d1b76d6ad6ae8bec2cf7c8561be452cc6",
+      "bytes": 2584
+    },
+    "assets/img/portfolio/telas/portal-engine-t2-mini.webp": {
+      "sha256": "ccdd2d192545645ce340e5f16ac9ec66d33d583eb7cbae40066ea9294725c2bd",
+      "bytes": 1970
+    },
+    "assets/img/portfolio/telas/portal-engine-t4-mini.webp": {
+      "sha256": "0a7c79d233a3ec60572213f51db7c50f334f78858f367f486cd7c80048fa3daf",
+      "bytes": 2496
+    },
+    "assets/img/portfolio/plataforma-lp-animacao-poster.webp": {
+      "sha256": "72700b728521031c8c7545c9f8e26ce348f650ed9c8ad0efeb56ec4ad0da2891",
+      "bytes": 34398
+    },
+    "assets/video/plataforma-lp-animacao.mp4": {
+      "sha256": "f745a6049a1872edcfeb505c7d9d3ef2fef3881e50976d5d174484ee7cc95733",
+      "bytes": 248881
+    },
+    "assets/img/portfolio/telas/plataforma-de-campanhas-t11-1600.webp": {
+      "sha256": "cdcce197f5ac4e942e886c031300a371c64d8275fa86bed8440c307a4240b3be",
+      "bytes": 55958
+    },
+    "assets/img/portfolio/telas/plataforma-de-campanhas-t12-1600.webp": {
+      "sha256": "57e5c17049040eae207e7d538ac9f76d10e1dbaef091fddaa78e070b7ffad920",
+      "bytes": 63276
+    },
+    "assets/img/portfolio/telas/plataforma-de-campanhas-t13-1600.webp": {
+      "sha256": "044798d4a39f4585fe9758427c881febf68878aa642920701b88bb7b9c04673e",
+      "bytes": 65806
+    },
+    "assets/img/portfolio/telas/plataforma-de-campanhas-t14-1600.webp": {
+      "sha256": "300c156a6967419a3df1c59d351a51bf37c7727e2e8000c3a8b8e9809f38f13c",
+      "bytes": 89562
+    },
+    "assets/img/portfolio/plataforma-lp-animacao-poster-mini.webp": {
+      "sha256": "659d7415c650c92b951ec84d68d3730c581b640ea59968d70bfd0c85bf2a6163",
+      "bytes": 1332
+    },
+    "assets/img/portfolio/telas/plataforma-de-campanhas-t11-mini.webp": {
+      "sha256": "982d6fec3b474948b3ed6aff966ee5e827bb14b2dacd34edd5180300eb8dfd56",
+      "bytes": 1612
+    },
+    "assets/img/portfolio/telas/plataforma-de-campanhas-t12-mini.webp": {
+      "sha256": "3816759ceff56db35482ce0dfa778f2f1834de1caa7aaeebee8cac17fb24a36d",
+      "bytes": 1414
+    },
+    "assets/img/portfolio/telas/plataforma-de-campanhas-t13-mini.webp": {
+      "sha256": "521dff50f297707da9ddb700f3929098ae6cb5d628fde109fb9b0a8cb56b0bd0",
+      "bytes": 1556
+    },
+    "assets/img/portfolio/telas/plataforma-de-campanhas-t14-mini.webp": {
+      "sha256": "9336d259fc31d45eb7944eed199d26ed110e7c9e83bab4b382b96d5703728a53",
+      "bytes": 1678
+    },
+    "assets/img/portfolio/projetos-novos/simulador-sisu-1-1600.webp": {
+      "sha256": "57bd0d495e8d157e47803b7f00182045d7152132cdc00f40c28ea8f1b1a486f2",
+      "bytes": 62904
+    },
+    "assets/img/portfolio/telas/simulador-sisu-t12-1600.webp": {
+      "sha256": "2fa8b734361d6b896b1e9cf1b6b0e33c8a1d09fbfcf01fcca37e37f7455fa693",
+      "bytes": 89162
+    },
+    "assets/img/portfolio/telas/simulador-sisu-t13-1600.webp": {
+      "sha256": "511587491982847ac90a3244b836bb55b7317dfa00197bb5b0f0aeb05ac3e73e",
+      "bytes": 67642
+    },
+    "assets/img/portfolio/telas/simulador-sisu-t14-1600.webp": {
+      "sha256": "d40356a2580d220465b7c240c2c42da654b46a836c7b0f78c2ba52a8cbb62556",
+      "bytes": 109044
+    },
+    "assets/img/portfolio/projetos-novos/simulador-sisu-1-mini.webp": {
+      "sha256": "c5038142e629bd6b7f00b1564624341fa6cca675b0dbeda102dea7f419aa11c5",
+      "bytes": 1752
+    },
+    "assets/img/portfolio/telas/simulador-sisu-t12-mini.webp": {
+      "sha256": "6e7cf6ddb7cfa45a9ec04b1f763723449ae5e73a03d13dfa2f5e581af81e48a4",
+      "bytes": 1038
+    },
+    "assets/img/portfolio/telas/simulador-sisu-t13-mini.webp": {
+      "sha256": "2921f7212dfd98a3d729aef32beb3410f3cff734cf4e4da8cf5fdf00bf70f9dd",
+      "bytes": 1396
+    },
+    "assets/img/portfolio/telas/simulador-sisu-t14-mini.webp": {
+      "sha256": "7a8c1255afb67d2df311721446da2b0bd674d2c00cda21a286c1532a0fd888cd",
+      "bytes": 1978
+    },
+    "assets/img/portfolio/projetos-novos/landing-pages-3-1600.webp": {
+      "sha256": "c15ce943d7c32f139bfc3df2e0002140df3c5b3da7ad08ab00da3c9fd3a3b617",
+      "bytes": 116790
+    },
+    "assets/img/portfolio/telas/landing-pages-de-campanha-t1-1600.webp": {
+      "sha256": "09cdc0f051bc79409e50db032f3e54eed747a7115a771808e9607fc63ba50d61",
+      "bytes": 69414
+    },
+    "assets/img/portfolio/telas/landing-pages-de-campanha-t2-1600.webp": {
+      "sha256": "52d1e137893a648b89971b08009c9b22c5076597327e85650c77489d4f85aed6",
+      "bytes": 52700
+    },
+    "assets/img/portfolio/telas/landing-pages-de-campanha-t3-1600.webp": {
+      "sha256": "6ccc3eef9b30b133a6cd0b4868fa84a9ad39ef50ba937df626a8da70454d5525",
+      "bytes": 45960
+    },
+    "assets/img/portfolio/projetos-novos/landing-pages-3-mini.webp": {
+      "sha256": "8c1c05162c21b1223476e6db7edb5fb82fd6dfa52c22c5bf789ee7d47d312314",
+      "bytes": 2966
+    },
+    "assets/img/portfolio/telas/landing-pages-de-campanha-t1-mini.webp": {
+      "sha256": "6cd2c47e41c153c9c9cfbc3b39e9e121581888d1a611981f2a4da49ad69959c3",
+      "bytes": 1768
+    },
+    "assets/img/portfolio/telas/landing-pages-de-campanha-t2-mini.webp": {
+      "sha256": "f10927e1d484a6643dce1af54e66935bdf236001ff70e188b276e6135a22deff",
+      "bytes": 1544
+    },
+    "assets/img/portfolio/telas/landing-pages-de-campanha-t3-mini.webp": {
+      "sha256": "18bf5085453519c174bc04fdd881da5d860da4d8818f8f335d1367396f0ac4f1",
+      "bytes": 1510
+    },
+    "assets/img/portfolio/projetos-novos/agente-notas-fiscais-1-1600.webp": {
+      "sha256": "c4942d3d5ce54cd687edc7bf96d6a0ab1013255d6cf7145b7c0fbdd7e7de83aa",
+      "bytes": 112034
+    },
+    "assets/img/portfolio/telas/agente-de-notas-fiscais-t1-1600.webp": {
+      "sha256": "c3b71f4ecdfb230a221ad432e3789fef0e6bf2f052a5a27f3b17139c06f7548d",
+      "bytes": 70206
+    },
+    "assets/img/portfolio/telas/agente-de-notas-fiscais-t2-1600.webp": {
+      "sha256": "468eebee43b8123f2383ad5504b82bf0a4eb36c70db56b9ac5fb48f18d551e3d",
+      "bytes": 79052
+    },
+    "assets/img/portfolio/telas/agente-de-notas-fiscais-t3-1600.webp": {
+      "sha256": "27076b1ccb74fa697ed669fd35f9237154f0f21f32e4eeae667fc58e594f2a9b",
+      "bytes": 51922
+    },
+    "assets/img/portfolio/telas/agente-de-notas-fiscais-t4-1600.webp": {
+      "sha256": "e47b82e4e7aca1bcbb0266cc58e2349b5b94c1cf4bc8d212611c77f38e55d5eb",
+      "bytes": 40820
+    },
+    "assets/img/portfolio/projetos-novos/agente-notas-fiscais-1-mini.webp": {
+      "sha256": "f762fd0f444a6c3dc16ac3548fcd01a73f128ff6d186e00086757d586911ec15",
+      "bytes": 1098
+    },
+    "assets/img/portfolio/telas/agente-de-notas-fiscais-t1-mini.webp": {
+      "sha256": "f0f0e478614eee24f7b4bc955009d6522cdcf39dee66001cea7c7a216b1b39d8",
+      "bytes": 1068
+    },
+    "assets/img/portfolio/telas/agente-de-notas-fiscais-t2-mini.webp": {
+      "sha256": "f1878d92b6836a5699413cdf186fe3cfefcf9f4384664f76c986d0011fc68975",
+      "bytes": 1586
+    },
+    "assets/img/portfolio/telas/agente-de-notas-fiscais-t3-mini.webp": {
+      "sha256": "beebf56b3e99538edf5103682e99396c09be133dcb4e1d4144119aa1491c8251",
+      "bytes": 1618
+    },
+    "assets/img/portfolio/telas/agente-de-notas-fiscais-t4-mini.webp": {
+      "sha256": "1433b182371303801d7d08a4f9c1c539d3eb38f72cc26161a65a204e05b6648b",
+      "bytes": 1084
+    },
+    "assets/img/portfolio/telas/sistema-de-copy-t1-1600.webp": {
+      "sha256": "b652b1b1968060ef8839eaecd8983baa111ee06da1cf9b954a8ec31868795c87",
+      "bytes": 87116
+    },
+    "assets/img/portfolio/telas/sistema-de-copy-t3-1600.webp": {
+      "sha256": "1792b6b8fba3f9a4e8547268b91370edf3aec8c930af81a39b54eed84dc991f9",
+      "bytes": 79446
+    },
+    "assets/img/portfolio/telas/sistema-de-copy-t2-1600.webp": {
+      "sha256": "a6ba1cd4f26301b63d9e113868ea775ebd958c681d1bd2cc8d5163f7d9dcfef9",
+      "bytes": 73984
+    },
+    "assets/img/portfolio/telas/sistema-de-copy-t4-1600.webp": {
+      "sha256": "63a11f1eddda964d80d4f5718a6e159138680d43b06acd752f4787db1e415f05",
+      "bytes": 46358
+    },
+    "assets/img/portfolio/telas/sistema-de-copy-t1-mini.webp": {
+      "sha256": "ed7ac021e10081338ccb8121958f59b9a909c56384af4f9f71a525c82a136dd5",
+      "bytes": 1344
+    },
+    "assets/img/portfolio/telas/sistema-de-copy-t3-mini.webp": {
+      "sha256": "b27080b502a42f6af8643ab77584d5df79d6a50530f7b2197ddb40fc362b4a28",
+      "bytes": 858
+    },
+    "assets/img/portfolio/telas/sistema-de-copy-t2-mini.webp": {
+      "sha256": "e15d44eab137ddfb1bbc8abccdedf24923b3437a8d564486f1e7999dfc0e02a8",
+      "bytes": 1342
+    },
+    "assets/img/portfolio/telas/sistema-de-copy-t4-mini.webp": {
+      "sha256": "195814f8b9120de5ffd24f8d7faf1f546987249b8b4df8aaab83617368488b42",
+      "bytes": 626
+    },
+    "assets/img/portfolio/telas/mesa-de-copy-promo-poster.webp": {
+      "sha256": "eab9e2052d8be3b87b3df09e24f0cdcbada9d2371e468a05e770c15aa2eab1c0",
+      "bytes": 71654
+    },
+    "assets/video/mesa-de-copy-promo.mp4": {
+      "sha256": "f8afe734f03b88cc5b879d778a445b15751c7a7f7bdabd0264202bd18250b555",
+      "bytes": 5843242
+    },
+    "assets/video/mesa-de-copy-promo.webm": {
+      "sha256": "faffbdf73d35320791abb5927b98da94b9c167d85e204053c8e3df122d10405c",
+      "bytes": 5409465
+    },
+    "assets/img/portfolio/telas/mesas-de-copy-e-posts-t7-1600.webp": {
+      "sha256": "7a29d68e96e1737460e9a48c5875da30bc616fa501858c3f0046bf2fcb20db4d",
+      "bytes": 82050
+    },
+    "assets/img/portfolio/telas/mesas-de-copy-e-posts-t8-1600.webp": {
+      "sha256": "83cc0967d7c0844d47bbb43a133389e8d44ec39b0774bde13bd99c82860d7ab5",
+      "bytes": 134150
+    },
+    "assets/img/portfolio/telas/mesas-de-copy-e-posts-t1-1600.webp": {
+      "sha256": "a4ecf3219bee2d3e78fbed26df88f6e06a5b9ece31834c1f6baca5d0c5014d23",
+      "bytes": 83378
+    },
+    "assets/img/portfolio/telas/mesas-de-copy-e-posts-t2-1600.webp": {
+      "sha256": "13ba860794926344ceccd2d5d3917dbfbc4d4fc23c48c8d4ed0f078e514ab777",
+      "bytes": 71040
+    },
+    "assets/img/portfolio/telas/mesa-de-copy-promo-poster-mini.webp": {
+      "sha256": "074e6c7ad5f854c9d699fce5e668be157dedcaaf5e95d7a3dfdb49ca972f1941",
+      "bytes": 1738
+    },
+    "assets/img/portfolio/telas/mesas-de-copy-e-posts-t7-mini.webp": {
+      "sha256": "11d64bce4c440ee5057876e2d9f5dfef52c2398db16f6b76922db761c6bbe46a",
+      "bytes": 1490
+    },
+    "assets/img/portfolio/telas/mesas-de-copy-e-posts-t8-mini.webp": {
+      "sha256": "27d9ae91ae814110034de02b79c6c9d3d6bdf5ef9c0a6194bddb70475ad8c75d",
+      "bytes": 910
+    },
+    "assets/img/portfolio/telas/mesas-de-copy-e-posts-t1-mini.webp": {
+      "sha256": "00da309be9434b3ea2dd34102a633d235d896b40c68d65a2caf071f78849a6b6",
+      "bytes": 1584
+    },
+    "assets/img/portfolio/telas/mesas-de-copy-e-posts-t2-mini.webp": {
+      "sha256": "60ba17da969709ad29b09f1bd7d6d4711f74b16a87eb32d422a2eb289d779a04",
+      "bytes": 1790
+    },
+    "assets/img/portfolio/telas/assistente-pessoal-t1-1600.webp": {
+      "sha256": "fc97c86f805d7925fefa99da76a1e71c07f3a970423c15d585986baa3c2c27ea",
+      "bytes": 20482
+    },
+    "assets/img/portfolio/telas/assistente-pessoal-t3-1600.webp": {
+      "sha256": "c91d688b2cf90493bcb725e43c79c14fb96081c5b269964508ceb3c2d71b309f",
+      "bytes": 47982
+    },
+    "assets/img/portfolio/telas/assistente-pessoal-t4-1600.webp": {
+      "sha256": "3754bc348a9345d9043deb2d2bb36652385d28c07021f5362787a66043e7c012",
+      "bytes": 40474
+    },
+    "assets/img/portfolio/telas/assistente-pessoal-t1-mini.webp": {
+      "sha256": "60448528b328e77a56a1530815d97267cb6acbdd757a065ebf82fab858777926",
+      "bytes": 616
+    },
+    "assets/img/portfolio/telas/assistente-pessoal-t3-mini.webp": {
+      "sha256": "5fa0c820f0ba4857f3a54dcc32fa9bcc2328c3823e26fa90fb8a0c02214f98bf",
+      "bytes": 560
+    },
+    "assets/img/portfolio/telas/assistente-pessoal-t4-mini.webp": {
+      "sha256": "2a6ef763a0d683e91c086d56fa9dd0ee9a36562c621e61bc47d4dfa9780c33da",
+      "bytes": 582
+    },
+    "assets/img/portfolio/telas/automacao-de-tela-t1-1600.webp": {
+      "sha256": "923ddc1383362175fb57a9fb61a6a90ce80f1cd45ecc279616fb16ba8892e2c2",
+      "bytes": 176914
+    },
+    "assets/img/portfolio/telas/automacao-de-tela-t2-1600.webp": {
+      "sha256": "a3c49b3cf636c9181e2e73b0fcf257015960d3d98d3d623cdcee0788bc96c049",
+      "bytes": 108702
+    },
+    "assets/img/portfolio/telas/automacao-de-tela-t3-1600.webp": {
+      "sha256": "98107d4aac9389acfcaebe5d672dfacf364e987cf6696f9f2551b0df0ffe153c",
+      "bytes": 102494
+    },
+    "assets/img/portfolio/telas/automacao-de-tela-t1-mini.webp": {
+      "sha256": "160ac4fdd6a3fa52a0c86bbad3d912c95e1851e36eb466345137974a26a762f3",
+      "bytes": 848
+    },
+    "assets/img/portfolio/telas/automacao-de-tela-t2-mini.webp": {
+      "sha256": "5b9d3d34785fe65eb3754b51177e9aa4f23347ea781164345af0217a64dd0301",
+      "bytes": 2258
+    },
+    "assets/img/portfolio/telas/automacao-de-tela-t3-mini.webp": {
+      "sha256": "ed7fe94b024ca894d9bece1f3529c1e5b58dbe6ba73fbf53f1951ae13b61d497",
+      "bytes": 2126
+    },
+    "assets/img/portfolio/telas/unissono-t1-1600.webp": {
+      "sha256": "abaa914111e4706c857ac6c1fe7be4e19fadc7a08cf9230da58329858d9ba3ec",
+      "bytes": 87568
+    },
+    "assets/img/portfolio/telas/unissono-t3-1600.webp": {
+      "sha256": "9d3b8af4cf000336ff86dedd60d42ed9f1b57a58707993ed60f7ccba9f17cecd",
+      "bytes": 54866
+    },
+    "assets/img/portfolio/telas/unissono-t2-1600.webp": {
+      "sha256": "7a068f2e4d3fdc09f02c8a7d75603198a6c56b24304f09d463247a767e1fa363",
+      "bytes": 112758
+    },
+    "assets/img/portfolio/telas/unissono-t1-mini.webp": {
+      "sha256": "a612e27b76b4eb6924c875877aed817ac85ea2d28be0e32c7dc0079eab0d43bd",
+      "bytes": 930
+    },
+    "assets/img/portfolio/telas/unissono-t3-mini.webp": {
+      "sha256": "5bbcb752a85ccdf6d8fb7d8529126a1179d66bc23dc5655e4ab9766732e28944",
+      "bytes": 1220
+    },
+    "assets/img/portfolio/telas/unissono-t2-mini.webp": {
+      "sha256": "eeda1a744fb6913da6da74445a2b4ac4636ada988b3636a83f95d8e5da4703dd",
+      "bytes": 2848
+    },
+    "assets/img/portfolio/telas/marketing-de-plataforma-de-estudos-t1-1600.webp": {
+      "sha256": "77aadb651841bfcc6b9654bf1fcdb55ebaf1cd5bf5b2df77cf0490af2fbda4ba",
+      "bytes": 199538
+    },
+    "assets/img/portfolio/telas/marketing-de-plataforma-de-estudos-t2-1600.webp": {
+      "sha256": "9b259985a2beff9a7bef2529491434b470e3434713189aaa1613f099135f155a",
+      "bytes": 143324
+    },
+    "assets/img/portfolio/telas/marketing-de-plataforma-de-estudos-t3-1600.webp": {
+      "sha256": "ee653ef7036b9552f3ee044bc8ec60225d2db6903b6fc0ab5531027f76cfde07",
+      "bytes": 98440
+    },
+    "assets/img/portfolio/telas/marketing-de-plataforma-de-estudos-t4-1600.webp": {
+      "sha256": "380ae572dd16fdc08ccffced0e7a2a2dee8f00d4eea57c8e970782d6530d1d9b",
+      "bytes": 63922
+    },
+    "assets/img/portfolio/telas/marketing-de-plataforma-de-estudos-t1-mini.webp": {
+      "sha256": "c686c413fb24f62c5a00a55e2e6f64edf9c8fa50bc8796db6248d6ba283b7a42",
+      "bytes": 3966
+    },
+    "assets/img/portfolio/telas/marketing-de-plataforma-de-estudos-t2-mini.webp": {
+      "sha256": "a3489b807284a8cd37c6887dc190d6a6bdc4383dd418351f770a03e04ca6c2f6",
+      "bytes": 2642
+    },
+    "assets/img/portfolio/telas/marketing-de-plataforma-de-estudos-t3-mini.webp": {
+      "sha256": "6284f4532f13e2caa82fb81971d3b3c3a5e7a982922d04bb5454d488de7ff2e5",
+      "bytes": 2422
+    },
+    "assets/img/portfolio/telas/marketing-de-plataforma-de-estudos-t4-mini.webp": {
+      "sha256": "3dab66599cb9e443ac5fac27ff68052226fb659a383cad8ec86113a70a93dad4",
+      "bytes": 2046
+    },
+    "assets/img/portfolio/telas/da-aula-ao-material-de-estudo-t1-1600.webp": {
+      "sha256": "f05cef775d4c83f5ca82e81488b498b5462b2de9cfbc3f90f378b75ea01989e9",
+      "bytes": 166672
+    },
+    "assets/img/resumo-ia-previa-mini.webp": {
+      "sha256": "f5be1f27e4c453a16e868a3267ef35e151943fb317f3ff414d044734a3518883",
+      "bytes": 574
+    },
+    "assets/img/portfolio/telas/da-aula-ao-material-de-estudo-t1-mini.webp": {
+      "sha256": "39d38a18dd540321f69cc361869ac4d4b770fe555f24dbef2ad0b4dcca8ef6aa",
+      "bytes": 1546
+    },
+    "assets/img/portfolio/telas/painel-de-vendas-e-metas-t1-960.webp": {
+      "sha256": "19ab47a0b577835dfb5149409ed103d06dac52d691b15888122e731e1eff5bc5",
+      "bytes": 46728
+    },
+    "assets/img/portfolio/telas/painel-de-vendas-e-metas-t3-960.webp": {
+      "sha256": "8234840fa41dffb7853ddc2cc135363bce08028b9fb7de9efbc714592ecb6a94",
+      "bytes": 43998
+    },
+    "assets/img/portfolio/telas/painel-de-vendas-e-metas-t2-960.webp": {
+      "sha256": "34011745661951363097da2ed4a524eee3505987b13c90d49e610f88f2651f9b",
+      "bytes": 37532
+    },
+    "assets/img/portfolio/telas/painel-de-vendas-e-metas-t4-960.webp": {
+      "sha256": "a93478d6d047619eafeb42440ddbef6f4a392d94f6c2d36ae135bdb3c3a36850",
+      "bytes": 35102
+    },
+    "assets/img/portfolio/telas/caminho-da-venda-t1-960.webp": {
+      "sha256": "b05ebb625824c3dd32b1912ec4ac15aed021a967ef09797bcc9c65ce3cd0d434",
+      "bytes": 35130
+    },
+    "assets/img/portfolio/telas/caminho-da-venda-t3-960.webp": {
+      "sha256": "6307586519393d65d04c13fce3ce082268ae05ae513f607b8baac4f21be21139",
+      "bytes": 33516
+    },
+    "assets/img/portfolio/telas/caminho-da-venda-t2-960.webp": {
+      "sha256": "5dc0ddc4703cd273445c5faabd97053fab79039ac3d221c82d8364784cce8b6f",
+      "bytes": 30042
+    },
+    "assets/img/portfolio/telas/caminho-da-venda-t4-960.webp": {
+      "sha256": "98543c930b062cfdfe0e98b96cad82a77ea6f66182d681bdb3a56f3fea8af3f5",
+      "bytes": 49040
+    },
+    "assets/img/portfolio/telas/origem-dos-leads-t11-960.webp": {
+      "sha256": "2976045378c1e2954a1ff9c39a2f689d883ac1dc641551dab166b29d768b2b93",
+      "bytes": 33638
+    },
+    "assets/img/portfolio/telas/origem-dos-leads-t12-960.webp": {
+      "sha256": "ffd2933d00e87d37314fe61985839fbd5ea1203251615ebac9d22820bb2acca1",
+      "bytes": 38148
+    },
+    "assets/img/portfolio/telas/origem-dos-leads-t13-960.webp": {
+      "sha256": "4846099b65e194d278d5bffe081e4f2c8a03fd73e6c17e9423c6af992984644d",
+      "bytes": 66852
+    },
+    "assets/img/portfolio/telas/origem-dos-leads-t14-960.webp": {
+      "sha256": "a518a39c2fee980b1136ca72042b6bfa7b57bbc533ff2d5fc504441b30e3e796",
+      "bytes": 43104
+    },
+    "assets/img/portfolio/telas/central-de-campanhas-t11-960.webp": {
+      "sha256": "24ddc04aeb237246d96b0a44ce50dc461941279219903d53b0ffeb0607d51107",
+      "bytes": 57584
+    },
+    "assets/img/portfolio/telas/central-de-campanhas-t12-960.webp": {
+      "sha256": "611d19cc1ff41726f70162daee05c91613c53bc704cacd028315ad8d251990e6",
+      "bytes": 58946
+    },
+    "assets/img/portfolio/telas/central-de-campanhas-t13-960.webp": {
+      "sha256": "50edf32fc865e721d4c9358a6c93eb756a61a71fe989cacdc2f49002461d24b8",
+      "bytes": 38402
+    },
+    "assets/img/portfolio/telas/central-de-campanhas-t14-960.webp": {
+      "sha256": "5f6db0a4a649788b4ae221437b1c066564dde6d31f5bec7879cfb3f850c7e71f",
+      "bytes": 51146
+    },
+    "assets/img/portfolio/telas/auditoria-de-painel-e-acervo-t11-960.webp": {
+      "sha256": "d97f1a666db9bfc183db18d1fd507ad80a3179a706ffb2840d1a2ce0c451244b",
+      "bytes": 87004
+    },
+    "assets/img/portfolio/telas/auditoria-de-painel-e-acervo-t12-960.webp": {
+      "sha256": "cad4779a2f34d2029a766e381a248d8a61eb4ac06236ff3d01071166717772dd",
+      "bytes": 53834
+    },
+    "assets/img/portfolio/telas/auditoria-de-painel-e-acervo-t13-960.webp": {
+      "sha256": "0f7260187980d75f12734adf916aa541b6ca94ea74f8e644e00d97a6acc763f3",
+      "bytes": 51404
+    },
+    "assets/img/portfolio/telas/auditoria-de-painel-e-acervo-t14-960.webp": {
+      "sha256": "037e556bdb303df7610637f9f2ff2fa3fbed70679b85f0ed6c40eb7b9dc36435",
+      "bytes": 76530
+    },
+    "assets/img/portfolio/projetos-novos/portal-engine-1-960.webp": {
+      "sha256": "3b57bc98d1acea9b48ff9008fcddfd6ad0501ce0a79146a611588df2f0d1573c",
+      "bytes": 57096
+    },
+    "assets/img/portfolio/telas/portal-engine-t1-960.webp": {
+      "sha256": "ed4adc65c3424f8ddf54ab2d301cdd8430fe94e75cf07cfc3f3c0d20c7c49e67",
+      "bytes": 89220
+    },
+    "assets/img/portfolio/telas/portal-engine-t3-960.webp": {
+      "sha256": "08a4a41731e059188b9bb5d7b27bc673626b4ded7eeec14cabf70a1c393acfef",
+      "bytes": 62712
+    },
+    "assets/img/portfolio/telas/portal-engine-t2-960.webp": {
+      "sha256": "7f3e5117eebfc25b75c7308339c0353f6cb75745ebb5082b593d3195823eb75e",
+      "bytes": 50758
+    },
+    "assets/img/portfolio/telas/portal-engine-t4-960.webp": {
+      "sha256": "62bfea98bc69e153e0142f4a0183f7574b49c668b2f432911bf02256c17845e5",
+      "bytes": 57562
+    },
+    "assets/img/portfolio/telas/plataforma-de-campanhas-t11-960.webp": {
+      "sha256": "ea8a54e395a1d153ebfce1540f916e290297d74a042e5cdb86686c863330dd9a",
+      "bytes": 28162
+    },
+    "assets/img/portfolio/telas/plataforma-de-campanhas-t12-960.webp": {
+      "sha256": "65d8ae8c0fdb6190757444d743eb08a1a53f4003c8719ef4a4c3dba76732ee1a",
+      "bytes": 30716
+    },
+    "assets/img/portfolio/telas/plataforma-de-campanhas-t13-960.webp": {
+      "sha256": "b898ad0ad411082bea9490ce07715daf1b3153dc915c307bdfe1aba306c048db",
+      "bytes": 33358
+    },
+    "assets/img/portfolio/telas/plataforma-de-campanhas-t14-960.webp": {
+      "sha256": "822893b8346c403af3fb79288b54f2c6901fdc69d75c7e5d7a50c7ae76ad2f51",
+      "bytes": 44258
+    },
+    "assets/img/portfolio/projetos-novos/simulador-sisu-1-960.webp": {
+      "sha256": "6b3f64bea82dc1b9240e5b49e7856a5e07651f59c34ad714dbe9545375aef89f",
+      "bytes": 33578
+    },
+    "assets/img/portfolio/telas/simulador-sisu-t12-960.webp": {
+      "sha256": "fd1c3014b7808e64dd2250ced25ded96fcad8c729419fb2c626cf1d888fade7b",
+      "bytes": 40482
+    },
+    "assets/img/portfolio/telas/simulador-sisu-t13-960.webp": {
+      "sha256": "94e6da80301dc76c6a33188a76f13cbdeca905863c3c24a73309915d8c8d878d",
+      "bytes": 30206
+    },
+    "assets/img/portfolio/telas/simulador-sisu-t14-960.webp": {
+      "sha256": "9f5bb553e3a3095fe1969befb5e589592690c2c0c41ec9dec386e0ff90eef5da",
+      "bytes": 50718
+    },
+    "assets/img/portfolio/projetos-novos/landing-pages-3-960.webp": {
+      "sha256": "848f9b24c7fd172a8e9922f6844a70dde2f14715077fc6e290ee41bd8785a51f",
+      "bytes": 58158
+    },
+    "assets/img/portfolio/telas/landing-pages-de-campanha-t1-960.webp": {
+      "sha256": "80aff3bd6f99e5b11b69942f64fa88962d808dc609662dd18b1fa3a7a2156006",
+      "bytes": 32112
+    },
+    "assets/img/portfolio/telas/landing-pages-de-campanha-t2-960.webp": {
+      "sha256": "769e9266e58304c5a5cf0b0a18d60d598954f07fbe6cd63fe101bc8456a184e3",
+      "bytes": 26222
+    },
+    "assets/img/portfolio/telas/landing-pages-de-campanha-t3-960.webp": {
+      "sha256": "a2ed5f27fd5d4db0c4fa5fe3b1dfbe5076a19e9ffc5a8e0ed40d7ccaf63671d5",
+      "bytes": 25440
+    },
+    "assets/img/portfolio/projetos-novos/agente-notas-fiscais-1-960.webp": {
+      "sha256": "4b8645b4dbf433655a6eaee636e4af06b965d0134a5c31ee98dad0b2cb22f42f",
+      "bytes": 57798
+    },
+    "assets/img/portfolio/telas/agente-de-notas-fiscais-t1-960.webp": {
+      "sha256": "005e0d96f7d0f2d3617f2fb00a7ce1845d938361b6384c4b45c7e61cafe72425",
+      "bytes": 34690
+    },
+    "assets/img/portfolio/telas/agente-de-notas-fiscais-t2-960.webp": {
+      "sha256": "bf74015aa2106f9be9712a56da60602ed0c3f484dffc2004bdbf363512fb1bf4",
+      "bytes": 33966
+    },
+    "assets/img/portfolio/telas/agente-de-notas-fiscais-t3-960.webp": {
+      "sha256": "3edb58effe2ca018bd3840422290bfdf2afd53655d6609ed744887c8ea11e16f",
+      "bytes": 23516
+    },
+    "assets/img/portfolio/telas/agente-de-notas-fiscais-t4-960.webp": {
+      "sha256": "8163505f96a0a7c6cade9b6678858c0f3fdbd784fc4d21c5f6f52858001dc1cb",
+      "bytes": 18202
+    },
+    "assets/img/portfolio/telas/sistema-de-copy-t1-960.webp": {
+      "sha256": "524ec1304c711c6511763a0b3367d6a0f44c9bb5e82e1f45c39f8bde7edbde96",
+      "bytes": 39466
+    },
+    "assets/img/portfolio/telas/sistema-de-copy-t3-960.webp": {
+      "sha256": "260952960c893807d1785100de70e060b174e924bfe9b91ded9302d4cc3c61c8",
+      "bytes": 34768
+    },
+    "assets/img/portfolio/telas/sistema-de-copy-t2-960.webp": {
+      "sha256": "3c151b44d256f7e8cd60379f9155272bf402743e864fd0aa609029c39741b2a0",
+      "bytes": 33368
+    },
+    "assets/img/portfolio/telas/sistema-de-copy-t4-960.webp": {
+      "sha256": "f08d4388d22674a80dcd4d6c16d8812c4cf9c700225a571c3e79e7647edcccd3",
+      "bytes": 19648
+    },
+    "assets/img/portfolio/telas/mesas-de-copy-e-posts-t7-960.webp": {
+      "sha256": "ce3f210f929bbd0f86a995e5b9886300394a6da1844842c348331fc76050dca0",
+      "bytes": 37740
+    },
+    "assets/img/portfolio/telas/mesas-de-copy-e-posts-t8-960.webp": {
+      "sha256": "df60d6e3435c10de8ca274bf33f6b5f9fdf6ea4b327cd86edeafa3823f927440",
+      "bytes": 57292
+    },
+    "assets/img/portfolio/telas/mesas-de-copy-e-posts-t1-960.webp": {
+      "sha256": "e44b9617d9313939ddb861eee1e2564e37e216232da5cc8ea7dbca12ccd15767",
+      "bytes": 40252
+    },
+    "assets/img/portfolio/telas/mesas-de-copy-e-posts-t2-960.webp": {
+      "sha256": "8a5591b9ba0b212424d45d45e718171767059e2429b6cbf0364e4649130310ee",
+      "bytes": 34058
+    },
+    "assets/img/portfolio/telas/assistente-pessoal-t1-960.webp": {
+      "sha256": "dd87d0d6849536999f58260c8aadabae8d30614ab52bca80ce56a8b5499ed189",
+      "bytes": 11494
+    },
+    "assets/img/portfolio/telas/assistente-pessoal-t3-960.webp": {
+      "sha256": "63cfee0dcf0619e1c9b5139bca6e18f854878f65a4d6ab10d2aa3579e6a9ff11",
+      "bytes": 21312
+    },
+    "assets/img/portfolio/telas/assistente-pessoal-t4-960.webp": {
+      "sha256": "e0b39edcb5ed657f7cd61c3623771bc368ac6ee0a6afc1e0ce327fb962e63da2",
+      "bytes": 20528
+    },
+    "assets/img/portfolio/telas/automacao-de-tela-t1-960.webp": {
+      "sha256": "9248ee5dd2523094d3f7055056b3603d3f7755c86089dc9ef468328000495abb",
+      "bytes": 86472
+    },
+    "assets/img/portfolio/telas/automacao-de-tela-t2-960.webp": {
+      "sha256": "20c3bcba796ecce76d5e9bf52b62db21c3d81dd2d992fb9525fee118c90d8156",
+      "bytes": 55058
+    },
+    "assets/img/portfolio/telas/automacao-de-tela-t3-960.webp": {
+      "sha256": "18290555236c35623467223b0586ca95d44dea6ab1b7c09e86727db86ea72998",
+      "bytes": 51062
+    },
+    "assets/img/portfolio/telas/unissono-t1-960.webp": {
+      "sha256": "56d57001d1b56d590f952e4190b2036a2bc0332b75898f9081dffad57d069749",
+      "bytes": 41056
+    },
+    "assets/img/portfolio/telas/unissono-t3-960.webp": {
+      "sha256": "b027aad234a0ea4d457e91c732f94bb0bcd63546f8ac8b8a14d15fedf69b4854",
+      "bytes": 27280
+    },
+    "assets/img/portfolio/telas/unissono-t2-960.webp": {
+      "sha256": "bd32ef361f00a5acee96cdf7f86a86ef3df9765c5463092466b3ba46ec458325",
+      "bytes": 54014
+    },
+    "assets/img/portfolio/telas/marketing-de-plataforma-de-estudos-t1-960.webp": {
+      "sha256": "593b11cce363b64141529d1490f95e30cbad1f5d50a7f55b886e330440602ce0",
+      "bytes": 99072
+    },
+    "assets/img/portfolio/telas/marketing-de-plataforma-de-estudos-t2-960.webp": {
+      "sha256": "0088c5f0738e047477f956df47470b7808647737a1a5704e55176ba5a12e7bbb",
+      "bytes": 66350
+    },
+    "assets/img/portfolio/telas/marketing-de-plataforma-de-estudos-t3-960.webp": {
+      "sha256": "839d104091ad7097dd1cd8596e4a6e384e84badd45261be95e054aa8693a6b1d",
+      "bytes": 50826
+    },
+    "assets/img/portfolio/telas/marketing-de-plataforma-de-estudos-t4-960.webp": {
+      "sha256": "68798a21981b53db74781adf634156f5b6fa791c433e4b32383427479f148f17",
+      "bytes": 31758
+    },
+    "assets/img/portfolio/telas/da-aula-ao-material-de-estudo-t1-960.webp": {
+      "sha256": "a73deb8ffb1914f30eaeafd82e73efff685694a15dedf228a95d755c75e5642b",
+      "bytes": 62038
+    },
+    "index.html": {
+      "sha256": "dda878c45e41043a86cc895942aa7d0d6d9a7788204a9f799f372af3e51f47db",
+      "bytes": 135137
+    },
+    "sobre/index.html": {
+      "sha256": "4a866077f2fc845b3110ced7f518427c41333c4c0835798b46a93faf379979ef",
+      "bytes": 6571
+    },
+    "estudos/index.html": {
+      "sha256": "f037739ad6bc7a7d4a161f8a25f9de005cbb965e0647a3241442d67b9c444fa7",
+      "bytes": 555
+    },
+    "plataforma/index.html": {
+      "sha256": "acd0187e7cff23a2675f839428a4392fb10b0f01928076bb0223d778c36ef443",
+      "bytes": 544
+    },
+    "jogos/index.html": {
+      "sha256": "fd05ce2d31f6e7e19ebaa87252dc5197e770aee749d6a1522fa6abbb55f8412d",
+      "bytes": 512
+    },
+    "projetos/index.html": {
+      "sha256": "4d8ab410abbdf040cd6d80f2fbf6d45513bbde7d0de1fc1b4fc3a73f6c14ceaa",
+      "bytes": 533
+    },
+    "projetos/planejamento-de-estudos/index.html": {
+      "sha256": "78f8f99c29ecdac104e7f5ee160c8ca52148bfb87392987b8c9263b337a1cb7d",
+      "bytes": 539
+    },
+    "projetos/resumos-de-estudo/index.html": {
+      "sha256": "9facdd188adf1c458ee7665fd9c753ad8fa2d6c7a1546494ec7f056f35350af2",
+      "bytes": 623
+    },
+    "assets/css/site.be16af150c38.css": {
+      "sha256": "be16af150c3882ecfd11a9be82188a4551dfe7b647cad7271eb6cb6d8f5f54ed",
+      "bytes": 27296
+    },
+    "assets/js/site.955b49aa75bd.js": {
+      "sha256": "955b49aa75bd70d4a82d43323598bcb45316c46f0113b3c7120a73a6fcaff77b",
+      "bytes": 16727
+    },
+    "assets/build.json": {
+      "sha256": "dff6664fcb70f26d90f4bb2f736822dee578d1a4f57a060d98c4238dfd29c440",
+      "bytes": 1308
+    },
+    "sitemap.xml": {
+      "sha256": "46f3da9f46e8ad25abe7f24a6f7d9cb87977ad5ab75a52aaf109ba6cc79aa500",
+      "bytes": 290
+    },
+    "robots.txt": {
+      "sha256": "12fa3f163273ff8b7596c5e3c8d6a9f3777ef1c135c83e4a3502723146996e23",
+      "bytes": 77
+    }
+  }
+}
